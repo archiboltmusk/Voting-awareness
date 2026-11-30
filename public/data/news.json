@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:57:11.606Z",
+  "generated": "2026-11-30T01:51:04.041Z",
   "cases": {
     "saradha": {
       "articles": [
@@ -16,18 +16,6 @@
           "source": "Live Law"
         },
         {
-          "title": "Amid TMC’s internal feud, Ritabrata targets Kunal over Saradha scam - ThePrint",
-          "pubDate": "2026-07-09",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHlMUndGMmNxMWtXb2s0anpCaDgzOEpvSjlZWmpSelRxLXpmaWNYVWFlWkk0eVVQVHBEaWF3dzRxcmxHX1RKR1JjUlV6VlFKZWpjb2FXWk5wVFhPc2RwenExMzE0QjFLT0VsQmtvVEJ6U2tvb0cwb2ZlN3ZYZ0RHNEJLdDF6S2NyUzFFYWNza181Q0JmNUVpbk5oUTF4UC1WX3fSAacBQVVfeXFMT0JqZ1hsMHNZbGVQano5WGFEbFBIU2VSMWV4RXBhNjNLU3F4MGE2eFlxdWY0TExBZl9zRl9oQnFWZXgxOFFwOEpSNUpmSmxvV2lPZXBIUWxGQ0xjWUVmUXVpV2hVNXF5ZndndDdUTXpjLXdBc3RkSVlYZE1SdXFxWlpvRW5wRTNDZFVKbHY5STRVY0NGWDZDX0NadElsVlktYmNLMlppekk?oc=5",
-          "source": "ThePrint"
-        },
-        {
-          "title": "Adhikari clears CBI action in Bengal Cooperative Scam Cases - Indian Cooperative",
-          "pubDate": "2026-05-14",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUs0bkgzZlVjNDhxMHlyclVHMG85X3c1NnpWV2Eta0owazZVbGs0ajljQzdac1ZZZjNTVEwyb014TW45OG9Ib2ZuZTUzU3Jhd3pOaUJ2RGd5THhTOHlDTXd4OTR4WXhUMjQ4RlNIQ2QzTnR5T2c2dmZTWHJXRHlYUDhDTm9vSkdUMm9zRmx1bWgtSzJ0cWZVcGpwUEM1WkVjeF9MSWVaMmpSZw?oc=5",
-          "source": "Indian Cooperative"
-        },
-        {
           "title": "Saradha ‘kingpin’ gets bail in last pending Barasat case after 13 years - Telegraph India",
           "pubDate": "2026-04-09",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQ0ZEQmxtdzVHREdxbVAwak82cWlZa3k1MUZMLVdodktvSkFaUEtsdEtIQmJtbGhORC0zZUpqejQyY2xJSWItSC1lRHAtYW9ZVzZWVmI0cE00THA0Y1ozbkxBVjJKa2RXeG1vSEh3d0FWenpsRWRydE02NFFFNjkwZGhaU2NYOS16c2ZndVliOHBVZEdTaHZkYTUweTVuUURKQUtjUDNidU9mVFlxRlNCTWdLMnQ2T2J6N0c2ckpKRUZzdG9DTGlqTWVBcGJIbThxUGdfMkNQdGFXd9IB3wFBVV95cUxOX3ZfLTVqLTdIWGlXelRZQ2paSDl5andaeVhsWTZIbGtyUHc4UWdtRzBYUGFQcWR5WktDZlJuOUp0aHJTbE41Ri10cnJlWEhESXZITkhmQ1R4VVZoMDJCMEF1UFVVYzdvMTVCMDFJVk8xZEZzaU15OVY4ZDl4R1MzYmVfUlU5MUExbFczUGwtQXlYMUlBbV9CMUpaeEhmczJ4S0hhZXFVTENYUlpEdDJJSUNTTG4tSkR3QTlyUWdld08wczY4MHFFckxSb2NmeFVlLUh2LWVqdnIyeFpmQk5V?oc=5",
@@ -38,6 +26,18 @@
           "pubDate": "2026-04-08",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQUV1WV82cHJ0RzZDR0JuX0Y0WnZnQ2g4bnZSTDQ5ZFBjZjliZkZuejJ4X1Y1S2FRM1NvN1ExS3A4T25aWnRpaEZjRk9LWUlLNHBCMUtHQzlLdlE4ZlNGU1NROXpwYTZnWTgzRDUyYUluUVF4XzVNck9yN2dhRjNka3VhVXc3RU9FUzk2RDdOanVmZXp6cVdLazVpNURxMEhzQ09ndVBTZElsY3NyWGtNMmkzODNhOFpvamRyYmtDWFo4UTQ4NDV6YXA3SXA5dkXSAdYBQVVfeXFMTWZwVW9Ja2F3VEk5dDE0Zy1GQ2ZZNGNOamdMYTJ3U1BXM3puT2Y5NmR1OXd6STRCVTlJT3VKT0o5LVpwYnNFcVpjOHl2WHI4dHVfUExzRU1sazhFeG8tbzh2bTY3T244SmlTNkFYMTEzdU9RTTBnWUJRVjJ4THBqdHVVSGRKNlljU0FTQVBURjJxOG9UME1RcWxlODRneEVKR2ZzNzBZWkswcHRxOG1sU0tCUkdOcDJEVDc4OWhfa3NQX05UbEdQX0hZY0dYSk1QUVJiMUpadw?oc=5",
           "source": "The Indian Express"
+        },
+        {
+          "title": "Saradha Chit Fund Scam – Case Study - Alice Blue",
+          "pubDate": "2025-12-10",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lU1NCMnRUMWlLM3dWdVBtV1Q5V285VkdxTXpaMUdmVEx6dkxDQlJSeWNYZy1aQ0pIeU9zZXlfVi1qN2d2c0ctcmViLU83TXdXY0k3U2xFeGd2SThFUFFxdFNJSklMdUZuaFVXaXc3WVVBN1JJ?oc=5",
+          "source": "Alice Blue"
+        },
+        {
+          "title": "Saradha Chit Fund Scam: SC to hear on Oct 17 CBI's plea against anticipatory bail granted to WB DGP... - LawBeat",
+          "pubDate": "2025-10-12",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV0ktOEhuOTdUdlVnSmZtU1FQX0cxdEhJblhPTHJjWWg3N2dBcFR2S0U2V25pX0ZJM1pOeGtrZmRUei1ZQVNOUWpWYjlQMFEzU0c2dUFpcWtEUmt2Z3FQNHBDRFBQXzQ0cmFWaW9PbEtYSm5Kb21MdXZMd2hRRHZueXNEOTEwWHRUTEgwbnJsYlpRUTU2ZnlkYnZPQ3NQa2hsZ0tEa25Tbjh5OVBDRTFJbFBMeExkMVMzQkxOMEF3bkZLTDN5R1VIamgwczA0ak1hMERBblJ2NTFnWEJlQWRnN1lMenlybWFFR3o3Yl9OONIB9AFBVV95cUxQZFJWdWV5WjladzZ0d3FSVlYzSDI5WlFTWm5rOFJXS3NPQ0tfZkhGSVRUaW5FWlB2Z0FyS0VYWFZmNkhfN1NyOG1uUkFwaHJxUlFMNEZ6N1VDbGNRdDhBM21KLURuaHA2Zy1RMXlNa3NOaGdtT0FSWWZ2WWVJQXRmdkx4MmFKNXUyUlR5b05JU1BBMVJ1NjRpMVlld0ZKVXRVcGpKNjItMWZXS0Uzdjk2aVlSbUE2VEZGb2F4QjZfcGVrRnRFRHY2dW1zaHUxYmhOR3N2ZnJQYkZkZklGaWp4NzNyMjI5WWFvZ3QyWXM3YUZ4V2lB?oc=5",
+          "source": "LawBeat"
         }
       ],
       "count24h": 0,
@@ -100,6 +100,12 @@
           "source": "India Today"
         },
         {
+          "title": "Narada sting case: CBI summons Mathew Samuel - ThePrint",
+          "pubDate": "2024-03-27",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelhZVjg0MkhtZmpoa3dpTDlnOTJMM2Jxc1F6V3JRbTJaa3JsSkRpSW5ubURrUEhMdi1ETENyb1JJVm1Tb1JQck9nRjg1MzNBRHJPODd5V2FaUHBKb3FCYkY2VVVuRUk4TnVhY19ma3NWcVpMUHE2VnltS00talBqcnV4MXbSAYoBQVVfeXFMTjdtS2RJM2I2Y1hzelBYTVRmbFhBaXFhbTJ5VXBNUUlMNXJNWXRGaE9YcllZNGljVnd3VDBSbzNnd0pyMTlyWVlNS01wYUJ3VG9MVDl0M2NLSmhweGVxX2tNN040bi1pUVBDTVQ1dDFEMTlhbFlXZEhtMUJFVU1XYml0SGFSa0Z0YXJ3?oc=5",
+          "source": "ThePrint"
+        },
+        {
           "title": "Top TMC leaders spar over Abhishek remarks on Narada sting operation’ - The Indian Express",
           "pubDate": "2023-09-18",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcS1mQTlOX2RQbFVPRGRMTjFITm4zUzQwZlFMcGliNHZ6LWVPdm1MTVhzLUFVTGJMNE5sUG5JQnVqRlBBR2xsY0dZRm1POS1TeVZLZjBqbFRtckZLQW5LcXZEZnJaTnFTM1luTTA4eVpaRTVZTGk5NDFIQ0lJOENIbUNIM0tLWkVYQ2lhSUJIVGhnVjlQZ1BMWnhaODhfeUtrWmZQb3NZbDZXQ2UxMjZ2QTBPLTRlOUZVanNZNNIBwwFBVV95cUxOWWMxMXBxZXkxOUdaYUg0QzZNaUZHZ2Nrd0dVRVpNUFZ6WnpmeV9jM0VFRFNYaWlNUklvYk9Ca0JtWjR0UGpVNks1cUh3RnhEcFl4NnBTdktDc0RPV2E0aEZwcG0xVUkwZ0ctMDBWSGtZOXVRU2lJMFpaTlhYX0NKS1lBdkVVdEc3b3JXN2MtLS1hRi1sUjNIU3ZJbENMcVBWaUNpdWJISzN6bVpfcXhFVFpVdzRndTl6bEtNNHZwbm5aakU?oc=5",
@@ -116,12 +122,6 @@
           "pubDate": "2021-09-02",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUFhoMTdlNGM4VDBTancyRXBRVzM0anJWZWlZYWVlREJCM3h5UVBUSG1wRG1pSlR6WjF6Ym1PWkp6aF9rTThxdWZMUVBWY0FpM3MzckgwUUxfVlNESWdtelk2SzRBN3dXMFJKRGZHMlR6QWJ1NnFSSV90Qm1IT3RISnBheEc0X1pNLUFqV0V4OTU1Q0YxZTJrRWVHTmRiRVZBYUpiLWQ3OFZYQl9mVGZXSzhvekRsMGpzR1NSMDJoUnhmS082RXhwWkpmdjhFNDRDeldSM0lfWdIB3AFBVV95cUxPWk54STdmNFN1V1BnbjBQa2J4dFktQlBfeE9OV2VDYV9fY250NWFiektnbTBmR3B1TFFrVmx2U18tTkRQUFJ3SkNSUURoMnlvSVd5bHEwaXg5RHplV1NKZHJtT1N6Z211MTRjOGRWQ0QtcmdlNXZaYlVWZWxrMjdYS2pLbUhEeEZOd3JERHlCZ1Utb0JILWpTSGstMldDSTh4Zy1FYmhsd2pzNEtJemt2eDU2NC1NblNoSVFHMnpqVXRreWJnSDVJNXNublc3MU5GS1NrUjNuWTJJQVZa?oc=5",
           "source": "India Today"
-        },
-        {
-          "title": "Narada sting case: ED names TMC leaders Firhad Hakim, Subrata Mukherjee in chargesheet - ANI News",
-          "pubDate": "2021-09-01",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMDRkby15ZWk5cFFNRk5BVWdBT1JTUUhqTnhIN2xZNHFJOTFocHBSckdRX05YaXdRWEV0Q0JGYWU5TDkwTnVrVEd5eEhEeGpjZDNxLWc0SkhCZEExSm9qa2xFRmhNOUpvTDAtcGZrZldPMHpnNF9MT1VOcFZOREtjQk82d1I0bFRscWJ3TXNienBGZ3ZUVlBRZUFPR0QybXFQYncteXhrRGNXZktmQjNWZWpSQlV1cE8wWHltWmVPYml6N0RwZmp2R1J6WV9nTGdwMDFIQU16VzNuTVl5R3pSQlln?oc=5",
-          "source": "ANI News"
         }
       ],
       "count24h": 0,
@@ -166,7 +166,7 @@
           "source": "News On AIR"
         }
       ],
-      "count24h": 1,
+      "count24h": 0,
       "count7d": 1
     },
     "cattle-trafficking": {
@@ -298,24 +298,6 @@
     "post-poll-violence-2021": {
       "articles": [
         {
-          "title": "CBI says it has registered 51 cases in connection with post-poll violence in West Bengal - ETLegalWorld",
-          "pubDate": "2026-11-16",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbTJqSHo0UkIwWHQ3ZWZJUEVXOVhxS0pwOHhFM1NMUGs3VEpnLUMwblJibV80dFNkOFotSlZYVUdQd0F5VXhpVEpNQThlSkZWSUJQS2VkbWdRMmlpTTJTWk54emZ2Qk9FTXJvbFNUYmE2NzJTZjRZZGNsclZqWThUS1hicnprLUx1ak1pbDBMSmdtZjBHU2NMTlliZEUtWEJaOEs0N01kRW9oTm1mTnBsUF9rd0Z3eG9EbnVZVk1kRlZFQkxGT3pQdWlTeGg3a3FoWElNRzlwa3RmWHNxcnZMRWtjUzd4elBzNXB1NHJwR0d1ZzTSAe4BQVVfeXFMUDllUUxRQVZ1MlQ1QWV6c1dYbnZ1MWh2Rm1mX0QwNmVzdU12U1dNcEdLd3Fqc0lKSWlzOXZPN3p3WVoyRUNwdXRJQzVQUnZvdVhVTXNXdVBrRFRZR1dsdWVCQ1FmakRqQkNYb1BxN3E0RDVvZXhwbllhTEFuLW9iTEpzcEQ5U2JNZ2VXNmJEdkI4S215dzdUMWFaTmFubk1OMUJNM0ZGX2lFd21mblMyWXZtUm4tMWo5YmZDQVpXRjNaYTdrbnBaaVdPRUhiUmM4UHM0ZG5vUXJUUE1zOUJFN2hvNlpnWUVMU1F1enFKQQ?oc=5",
-          "source": "ETLegalWorld"
-        },
-        {
-          "title": "West Bengal post-poll violence: CBI withdraws 20 transfer pleas in SC - The Pioneer",
-          "pubDate": "2026-10-29",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3ZkTVVOTTdfNXJSc0p4d09zREIxVWFyejFzSU5GcUEzeHZIb09fNzBCRzltYUc5WXYtM0tGbW5tOFl3UkN0MDhMMlpSWjh0U3RPUThVUjBVeFdqWG10YzV0VXRYZ3kzNG4yY0RqLUFpeER4em9kNlhMS0VoekZ6ZVc0TEthc2N4SDRrSTBfVXVmNWR5NDlCR0paUmZVblNmMXdwZkdaeHfSAbYBQVVfeXFMT2xKekZtdWFLMUpyaVRWQnVsUC12eXM3blh2SjVoVWpIcnQ0TEgzeE1iODRIbi1CS2o4eDJKQlc3bnBxcFpWR0thRWRFSi1rT3N0N2g4cnkwRWR3RlNEdXh4bGxoRlJQYVNGWnVRUGV6cVZxaW16ZDdwRVlTaGpiSlN6SE45bE1Ic2gwMHBJWFowY25hb2xSNXdGbHdkM0ZDOUJUdTVVRjlFVm5zUEpQZzY2UW1TZ3c?oc=5",
-          "source": "The Pioneer"
-        },
-        {
-          "title": "'Changed circumstances': CBI withdraws pleas to transfer 2021 West Bengal poll violence trials - The Economic Times",
-          "pubDate": "2026-10-29",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDhQM0RydDduQkE2MC1nRDJ3VXhIMEFUSldWNFlFaVpROWJYYlk2LXp0SEl0cUluQWcwU0dWSXFIOHY3RXM2TmFZSnJyMl82TnFmdmZqbW5ydTRCcUNaWEcxNUQyNV9XZnV4TU9CcERILXJZTGFuZG1lR0N0S3k5TlNIblZzTU9tM1FRdXhWNjdHNExUUlNndWVncE5uZ0J3YXBjRms4aDhUcm1YaHZfQnRFQ05pWjVBZ2EtdXJsZWRoN0V2SUw1VzlaVWJ4NDh3NGdpcklvMm5RX1dXeWVZYWdLOUozR2NReERrY9IB8gFBVV95cUxQX19OX3JPVDRrbmI5VDNEMFFZWjdpdHFGaGFQeXY2aVlFbGNuYmdqN1pZM2E3aDN2NDVSZGtZd1czVzIxcmMzWmx5MTFRT1pCQjA3TXZSWE9CV0ZMUDhFYmNaeWtTREJ5OHZtbHNIdHNmV19jM3h2WGI5Y0ZoYkhzZW9xVVEzQWFzcVFveWJSemhkTVVick00OXBCd3RwTHg1RTRibzZyZHZoMU9UeHpCd251UDVLWWtGSXRFaWdaa3hpTDM1ZUhhVXh6d2ZlUE5MZFVZMEhzZERKc3g2T0dhMHZZcnJqaVZMajZBaFhVTGV3UQ?oc=5",
-          "source": "The Economic Times"
-        },
-        {
           "title": "CBI Withdraws Plea In Supreme Court To Transfer 2021 West Bengal Post-Poll Violence Cases - Live Law",
           "pubDate": "2026-10-28",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkpMZWVZVjFNSm9vS1ZQY2tLWHJDVzhvS2xIVnhSWE52RUZzYmxiOG05YmV4dkI4VlhVanU2bUhmb1RWRFprYndseU10UGhtNllhT0VXaktTa3l1c055R2t5VmkwbExCa3BDNGZ2ZGJFRzlHYkZUakNzN2dUdXlSS3c0U2hSVVVEdFVvVndEMjNncXJ3cUU5QTZ6OUd1MFJhWWNSN3VObjl2bm1VZ2pUVnl0aTQ0Nk5sU1c1ZGw1OHhuOWZwQXZsTmE0TdIB0AFBVV95cUxOOWxERDBFWTJOTjByQ3ZpR3QzMWpfVVFYMUdsZ1dGRVF1UERidUZXak5feXJESl9IYTg5bkUydndUREZmOHN1alJkMzRSZV9fOEJObGJJNnFKb1IyUWVzZXgwLUFCLTkwZGZuX0t3eHY0dUpjZV9zN0NKZHJuQXJ0Z1NnNGJxN2ZjWTRCQVBnTmZtM20xaVpUSEFsNXlPOXRmWjFYRFpFby1pc3JrcUVsWG5qVm5ZbFpFeTlKYWtNeE5WY3pZeUI5aVQtUXdDXzM3?oc=5",
@@ -332,6 +314,24 @@
           "pubDate": "2026-10-28",
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSGpjaXQzbHFmeFB2eV9LLWx1S1dTR1NTYkRGMVBwR21xYUJSdDJVeVREZmNfNDVaVEtlTHNJLTZsWG1kTmxFZ05ReWlLdjRFeFZKcXJSZGVnR0VzNEVscno5V2gtYm9HbmdaeFU5WG1MSFp6aWZVODBQNkRTbmw1b21KZ0pUdGdfMmY0QTh1RDcxZE5DSU5veGdCUTU5OS1yQjFZa0JXTjZEU1NjTU53eGFFbFh0b2hseG9qMDc1YTRZWk9xLWJIMXY0WHV0Q0hwS0I0T2JSVFdGWkk1RndCcEpiZEgtT01wNklzeUNvN25TdW90NGdFZlVNMktUQWhYWVRB?oc=5",
           "source": "India Legal"
+        },
+        {
+          "title": "CBI withdraws 20 petitions from SC on Bengal post-poll violence - Rediff.com",
+          "pubDate": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNU5JYjZGN3poN01PNm9SVkoyNFBoaVQ1UHFjNGEtZGI0ZEQtRVlKcEQ4U1VGM3g5b0NnOEp3VmRYZzlLaHo5UU9xVzFKUHJadHFxR21RVmp4MDRZRVYzSjFyYmV5T2lldklZRDRuSzJsX0VXanl2T1RkNjhUbDZTb0NCYTJFbnREZHhjbzJibkxzdFNqZ05yWEtNSWhUWWFxaUNrYXFFU1lod1p2SWFBbNIBswFBVV95cUxQUmZYakx0X1hDQl84OHpyT1Fycm9DS2ozdnBtQ1ZSTUZ4eW56bTM2Z1dDQlloVjBKOW5jUFl1QU1mQjN6LXZFaWpQNXVYeE5mWjhnNlc4MVpkT2xLcDlhLUlrY1A5bTVWN2ZXREpSYmx6cjBRV1lTa2lnNHI1Q1pnck4zakFoaHlJbHlFWEZiUkZUVkp0UVl1RllXT2FnaTZERWZFLVZ1QndJTTVYaGZOcVJ1aw?oc=5",
+          "source": "Rediff.com"
+        },
+        {
+          "title": "Supreme Court: CBI Withdraws Pleas To Transfer 2021 Bengal Post-Poll Violence Trials Out Of State - LawChakra",
+          "pubDate": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hWFloQlc5di1EWDZ4YnZXYmF4dUhHOGRhU0VObTBBbk14VHVvdFdPMktxOExNNnJCTlozMkZLck1CV3I0c2U3MTdfd2lZVWhBZ1UwclhtQUhtNno5a01jNVFzRTNIUQ?oc=5",
+          "source": "LawChakra"
+        },
+        {
+          "title": "CBI Withdraws Pleas In SC To Transfer 2021 Bengal Post-Poll Violence Trials Outside State - OdishaBytes",
+          "pubDate": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMFFLeUxhcUo3N0RRN0VvQmNSNlc3WERWalo4c3BDejFReTVuMWpxQ0Y2Y01VSEJ2bG8wbGNvcDlrOUFscHBSVUhjLXFxb3NNY0dCRndFNFJZc2JWNS1vZ3RYdjRCVzlHVEF3MzBsbHNFVEFQcWs3akE5VHpZUmVaVS1VQW9FTmkyZTJJVG5MWUhCbHVvMjBYVUp3UzBFeFMyZTdvRDJBT2RRTFBhcFl1XzRvNTfSAboBQVVfeXFMUGk2U2ZrY3ZidTk4OEwydExpZ3dFTERZc2hvZy1US284b1R0Vlk4THZYdXRkd1ZuTlNwbC0tWmdudTZleVB5NElZQmJ1dGRWVkZ4bnFtZnM0VEppNEVNM19zQTNjRTI5Q3YwOG5yYmYxOWZ6YVRhbWtiejlDQUl2M3ZDcjRtRjB0Z0hTR3ZVaDhXclExZHk1NzJxLWNDQmxkOU9mWlI0QW1TWXoxYTkzZjFMUG00dEkydHBB?oc=5",
+          "source": "OdishaBytes"
         }
       ],
       "count24h": 0,
