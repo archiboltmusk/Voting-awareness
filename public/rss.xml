@@ -5,7 +5,7 @@
     <link>https://voting-awareness.vercel.app</link>
     <description>Latest headlines on Bengal corruption cases, court hearings, and political accountability — updated every 6 hours.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 05:19:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:53:52 GMT</lastBuildDate>
     <atom:link href="https://voting-awareness.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://voting-awareness.vercel.app/favicon.svg</url>
@@ -143,19 +143,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>‘You cannot fight politically, so it is a bulldozer, sometimes a false case’: Abhishek Banerjee - The New Indian Express</title>
-      <link>https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa1Z3Q29sWDB5M1hfRTd2QmNVV2p5UjVnQ2huNFloalR4WkxQeEk0X0hPQkdsc1ByeXVUWHA0b2Y5aml0R3pjdU8yWXJZQUhBSG1ha2l0aE1lanIxTDdDdXpscTJVN3pfMVdZc1Q4c1NxeWlLVkF2eVVSMDYwR1NVZnJKZFVfWUI5X25adFpoYVFWaUpKSXVwX0RnUEg3Q3NrM2hTWmxWekxJa3FsbVdTLVVIN2IxRGtOYV9ITUZTRGZ6ZzR4dldFTTJVNW43V2RHVnpkOW5ES01ZWEI3NmlUUE05QU10eVRhS2fSAfcBQVVfeXFMUE1TMGZQRUtQdFlicDZjUkdORnZTWTQtcjN6MTkwTTZUbGNoVmxqcDhVT0tnbVhnNVh1UThyWW1QMFJfSEdISi1tM0VfS2ZhTDYzVVlXdHdCcERxSVJiMkhKWVNPaS1DYk5PR2NSNzhQSndKbTczekdxTTlKMXdkbnFmbkNiSnBPMHZraGFwSHlIbUpIOFZZT3puYVZ4VGxZZEcxeWc2ZkFfOWpwUGUzcVNMZW1yUzRJZ1FFb0M3S056MExYVEdIN180NE12QTdTY296NHFpWkdiRlE3TjNxLXNmampCVFNtSTk1eElpTTNKWE43OTFoOA?oc=5</link>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <source>The New Indian Express</source>
-      <category>narada</category>
-      <content:encoded>
-        <![CDATA[
-          <p>‘You cannot fight politically, so it is a bulldozer, sometimes a false case’: Abhishek Banerjee - The New Indian Express</p>
-          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
-        ]]>
-      </content:encoded>
-    </item>
-    <item>
       <title>Suvendu Adhikari spared in Narada case but I am facing false cases: Abhishek Banerjee - India Today</title>
       <link>https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGRtMlhySWZkNng4Rmo2Smk3RkhHenJfdW5nSnRrTmF6MnBHcldBSzk3cmVyZV9Iclp4eDl4N0hoSnJQN1luVU56WVJxbGtZOG52VXV6UkVwVG0xOG1NQy1SZldvQTEzeEhnbUtqNENxWEpIcmtaY1BSRXZ5ZThTOTBYRER0Z1p6bGlMX2dyTTl2VlM4VWVXLU9WNWQyOEZjNnBoN2VIblpFaFE4TVNWb1RFQlhibHlqRzhzdW5OUmtNVWltczhEMDdyX2szaW83U0HSAdcBQVVfeXFMUDdGTDhyWWs1S3JTR1lRZmdTb1RoRzB0WFViakROMDg0VFRjNURFVnRwTHpoeHh3dmFPTy1ZOFhfYThsRGVqaFRiYXkxcUVQYlRFd2xoT1lKcjZvQnBwN3hHN3I5aTU3NXhKNnFJRk85Y1BCRTFBbHZGQUNQa2gxcWJOVkRVTEZoWGRDcmdtM0k0VGNxNEpaR3F3bXJkaG1xNGZOVE5yTmVMYkN2Qk43Tlo0dXRpRU9OSXlZTzV1V3dGZ0VPdk9PWWFQdWU2eTNJUnBYUGZFa1k?oc=5</link>
       <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
@@ -164,6 +151,19 @@
       <content:encoded>
         <![CDATA[
           <p>Suvendu Adhikari spared in Narada case but I am facing false cases: Abhishek Banerjee - India Today</p>
+          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
+        ]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>‘You cannot fight politically, so it is a bulldozer, sometimes a false case’: Abhishek Banerjee - The New Indian Express</title>
+      <link>https://news.google.com/rss/articles/CBMi6gFBVV95cUxNa1Z3Q29sWDB5M1hfRTd2QmNVV2p5UjVnQ2huNFloalR4WkxQeEk0X0hPQkdsc1ByeXVUWHA0b2Y5aml0R3pjdU8yWXJZQUhBSG1ha2l0aE1lanIxTDdDdXpscTJVN3pfMVdZc1Q4c1NxeWlLVkF2eVVSMDYwR1NVZnJKZFVfWUI5X25adFpoYVFWaUpKSXVwX0RnUEg3Q3NrM2hTWmxWekxJa3FsbVdTLVVIN2IxRGtOYV9ITUZTRGZ6ZzR4dldFTTJVNW43V2RHVnpkOW5ES01ZWEI3NmlUUE05QU10eVRhS2fSAfcBQVVfeXFMUE1TMGZQRUtQdFlicDZjUkdORnZTWTQtcjN6MTkwTTZUbGNoVmxqcDhVT0tnbVhnNVh1UThyWW1QMFJfSEdISi1tM0VfS2ZhTDYzVVlXdHdCcERxSVJiMkhKWVNPaS1DYk5PR2NSNzhQSndKbTczekdxTTlKMXdkbnFmbkNiSnBPMHZraGFwSHlIbUpIOFZZT3puYVZ4VGxZZEcxeWc2ZkFfOWpwUGUzcVNMZW1yUzRJZ1FFb0M3S056MExYVEdIN180NE12QTdTY296NHFpWkdiRlE3TjNxLXNmampCVFNtSTk1eElpTTNKWE43OTFoOA?oc=5</link>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
+      <source>The New Indian Express</source>
+      <category>narada</category>
+      <content:encoded>
+        <![CDATA[
+          <p>‘You cannot fight politically, so it is a bulldozer, sometimes a false case’: Abhishek Banerjee - The New Indian Express</p>
           <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
         ]]>
       </content:encoded>
@@ -195,14 +195,14 @@
       </content:encoded>
     </item>
     <item>
-      <title>Suvendu Adhikari’s Affidavit Revives Focus on Narada Sting Case—Putting BJP–TMC Clash Back in Focus Ahead of 2026 Bengal Election - NewsGram</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalFfUnA1MHZqM1dnQWVFR2tWdTktQWV5aG53Q2pwNjZna2FiM3JrZEppNTJwRm8ySVpEbENjd3VyVURrQU13Q2RJZmxhOThTR2Ewd1J3QVp2V2xEUzFtS3p4RlctRVRWMDBGMF9iZ2tUU3BXVmEyTWlwcW5VZC1aT2FHVHhFOTFJSGNEU0dZUmNETFlyTHh4OV9PYkQyeVl3aGgtTkRMcl9JSDJhR3lkZFNkaGFuSUQy0gHGAUFVX3lxTE92SE44X196aWZFajdZUlJzSjlzTlZMNzVNenNmVWFUUjIyVHIxSTBHNXNobGJBbF9HSmlPY0V5MVBoTXBPN3hYV2RIU25UakdyZlhIRFpDaWxfb0tFZm9YSHM2aFRDSUEwVHNmMnhITUdpdS10TEc3UnRJbnpwRU9jTllzdG5UdGtYMzJSMEhkVzFxREg1Z19tODFBOTZoaWFYUDFzb0lzSnRSMHJnc29pWTdUcjZ1OUJuV1RsTldRS1dFU0diUQ?oc=5</link>
-      <pubDate>Sun, 05 Apr 2026 00:00:00 GMT</pubDate>
-      <source>NewsGram</source>
+      <title>CBI summons journalist Mathew Samuel in Narada Sting case again - India Today</title>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQN0hiYU54dXdLMVNNUXpiUzNYSHdKY2ZNc0VtY2NvT2phMUk3WFBTRDNTRmpoVUM3SFJYQmRjT0Z0WHdMb09PcGZwSkNHOWFfenA4RjhZOE5pM2sxblZLRlpoZ0R0RFFSSEVJVVFLNEFaVmV2cnBYb3lTYlFfbnk4MEVWSzNGYXpJLUxoNnphNWtWbUQyeEVhSmlzUnZwc0RGNXJCSWZaWFNJMGxKbHlZLTAyT25oMzVWUXhGOEUtTdIBxAFBVV95cUxNdlpzSDhOTXBUZW82enNLS0J3SklTLUVoeXVHX1cwX0VhbVBVVkFHYVozcDFZd202SVo1RElfVEN2X2hBYWcwYkE4c1RWY19DODZRMjB5UDh2ZUJYbWZyTkFzdk1SV2VuQlFwdU56VXBCQXFZNENvaVJFT00ybENtbnRIemVSQy1qUXY2LUJKSWFYdEdhdUFGYmViTE9MNDhCVkh3cjkyQ1BZTTRsWmJXQXZtN2hqdy1Gd0NIajl1WEhfUkdU?oc=5</link>
+      <pubDate>Wed, 07 Aug 2024 00:00:00 GMT</pubDate>
+      <source>India Today</source>
       <category>narada</category>
       <content:encoded>
         <![CDATA[
-          <p>Suvendu Adhikari’s Affidavit Revives Focus on Narada Sting Case—Putting BJP–TMC Clash Back in Focus Ahead of 2026 Bengal Election - NewsGram</p>
+          <p>CBI summons journalist Mathew Samuel in Narada Sting case again - India Today</p>
           <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
         ]]>
       </content:encoded>
@@ -364,19 +364,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>Prime accused in Bengal coal smuggling case residing in Vanuatu Islands: CBI - The Hans India</title>
-      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFNsYmwtY2JGZ0Q3dUR4OWdsU1dJREE3VzkyX1hoX3h5dHowam54endWeGtpNFY5OTNLTzgydzBTSjRiUGRzOXktVm82Q19vcElwVDZlTVYyM0ZhaUpjVGxFTXMyc0tYX2tUQWxDcERxZWVURW1fNDRLNm4xbDR0ZnIycDhPUG5JLTltWkFNdEFYUzVYMjNKOW81OFYxVW5zbVB1dGM4LXozRzRkVHp6dFFpby1UQlBFNkUtX3U3eW9TcVHSAcgBQVVfeXFMTldVOTduOElXSlVfaFlRRVBFblpHUkhUMVhUOFhSX09lZDZlekpEcUFZYkMyZDdtd0NVYnYtNTJYTWNFTU1wZXBsOHdkSzZ1X1RHTGFfb2FRRmxOSG1XejZJRFNIWU9WcVh5M2xSTzUwallJVm9LdmRKa3NOc0hyeWM0cmkycEhIRkU5WmE4cEVORUpVeWZudjRxLWNJS1dsdDJaamF1ZWdqOXRLdC1nR2t5UjVFMlJxVFVvMkxxSE5ZM3JjWDU3VzE?oc=5</link>
-      <pubDate>Mon, 07 Jul 2025 00:00:00 GMT</pubDate>
-      <source>The Hans India</source>
-      <category>coal-mafia</category>
-      <content:encoded>
-        <![CDATA[
-          <p>Prime accused in Bengal coal smuggling case residing in Vanuatu Islands: CBI - The Hans India</p>
-          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
-        ]]>
-      </content:encoded>
-    </item>
-    <item>
       <title>Coal scam accused Vinay Mishra hiding in Vanuatu under new identity, says CBI - Daijiworld</title>
       <link>https://news.google.com/rss/articles/CBMiakFVX3lxTE1FdmkzLWtmblJHZW1GbFJ4X0t5UFdlWWx5d2hjcXV0UUwzYTBWcC1uc1hqckxfajlyR0dVTGdra0xpSmhidXhROGVLV1FPVUlzZ1FHMnlaOTg1eXFmallCeC1DMnoyNjhNLVE?oc=5</link>
       <pubDate>Mon, 07 Jul 2025 00:00:00 GMT</pubDate>
@@ -385,6 +372,19 @@
       <content:encoded>
         <![CDATA[
           <p>Coal scam accused Vinay Mishra hiding in Vanuatu under new identity, says CBI - Daijiworld</p>
+          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
+        ]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>Prime accused in Bengal coal smuggling case residing in Vanuatu Islands: CBI - The Hans India</title>
+      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFNsYmwtY2JGZ0Q3dUR4OWdsU1dJREE3VzkyX1hoX3h5dHowam54endWeGtpNFY5OTNLTzgydzBTSjRiUGRzOXktVm82Q19vcElwVDZlTVYyM0ZhaUpjVGxFTXMyc0tYX2tUQWxDcERxZWVURW1fNDRLNm4xbDR0ZnIycDhPUG5JLTltWkFNdEFYUzVYMjNKOW81OFYxVW5zbVB1dGM4LXozRzRkVHp6dFFpby1UQlBFNkUtX3U3eW9TcVHSAcgBQVVfeXFMTldVOTduOElXSlVfaFlRRVBFblpHUkhUMVhUOFhSX09lZDZlekpEcUFZYkMyZDdtd0NVYnYtNTJYTWNFTU1wZXBsOHdkSzZ1X1RHTGFfb2FRRmxOSG1XejZJRFNIWU9WcVh5M2xSTzUwallJVm9LdmRKa3NOc0hyeWM0cmkycEhIRkU5WmE4cEVORUpVeWZudjRxLWNJS1dsdDJaamF1ZWdqOXRLdC1nR2t5UjVFMlJxVFVvMkxxSE5ZM3JjWDU3VzE?oc=5</link>
+      <pubDate>Mon, 07 Jul 2025 00:00:00 GMT</pubDate>
+      <source>The Hans India</source>
+      <category>coal-mafia</category>
+      <content:encoded>
+        <![CDATA[
+          <p>Prime accused in Bengal coal smuggling case residing in Vanuatu Islands: CBI - The Hans India</p>
           <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
         ]]>
       </content:encoded>
@@ -442,19 +442,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>Ex-minister Jyotipriya cites ill-health, resigns from TMC - The Times of India</title>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNTG9sNmpud2kwTEZ2NlY0am9oTkk3R09NODcwakVFbDJTbUN0eEtvNDZOcEpRYkNmSlpUVDhEUWk5MXFfbkJmMmI3Tm50THNkTTAtOFJ2bTdtNHpUR3dHWF8xcFpWRHRHXzNuN3dvd3FZcU1XOGg0NWZhMFNHVkJGYm5iU0tNT0dLbXo2WWlqWU9EUmRpdDUyZjlXRDl2Ui1vMXhxSWZfQVRtQ1c0bmI4Q3BoTDRhN2pMZWFJMnRvZ2pGX2NpWEpZWWtNONIB0AFBVV95cUxPdmhMZmp2VUxleUlSbTdaLWFSbXFZbUs3cll2N1V3Z3BFNURlOHB4SlRYdGNHclFNN3JIM1ZlekZIMDktUDNkNjZtbGdDdDVuUWRORVlNS1drMWtzdWFPaWprRHprQnZ2RVI1R3I1bkNqem9KS2hucmN1Tk1MYUN3Y2t5dnJZaGhPQmN5ZUxBNnV2VzBrRmRiZGZvZ1ZZSlFHUi1sS1U3Vk1od2dObFotOUZxWW5uR2VEYW5ON1JTaXhhTG1wcWN2TGRlcTZTR3BZ?oc=5</link>
-      <pubDate>Fri, 19 Jun 2026 00:00:00 GMT</pubDate>
-      <source>The Times of India</source>
-      <category>ration-scam</category>
-      <content:encoded>
-        <![CDATA[
-          <p>Ex-minister Jyotipriya cites ill-health, resigns from TMC - The Times of India</p>
-          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
-        ]]>
-      </content:encoded>
-    </item>
-    <item>
       <title>West Bengal PDS scam: Former Minister Jyotipriya Mallick granted bail - The Hindu</title>
       <link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2o4OFExYTY2RUZCRXdJeU1tZXBFMlk0eUJyeDBEWDV4d0pNUkpIcFAycWhsOWJON2dkb2o4SkhuS1lvVmdzSktMYUR3QzBzQUhUc2lRVXpkZWo4YUV3TXZiN3AzTlVtZ2RJb2RmVjgwcFZ5ZmtmVUVCSzNuNFpRU2FleUJIMFRiNi1UQms3bHhGdTlaTm9sNGROYXFNWkJMSUZsV2M5N1hKY3k5cEdxNHJ2bjhvMmlLd0VSVHBISm1rMGlOV0NOVVFBUWc2TG1aWUFiNE1n0gHcAUFVX3lxTE1zamZCX25DMHV2X2o5SGprV3hVOWJxWFZjd3Q3RFBicVdnX05NeDNQaHJvLTlEMUtUemZqTmFLVEkza21vVXpLSUdpdV8xUS1Wa2tJY2NJVlBsYzRhOVQ3cW9lLW01cGJfS1ZYdHE1MmRNRlFHZnZ6eE0zUl9WRTI2N1ZFcUlsVFRTcXFaLU9qUXBrVEIzM2FLWktrS0k5NWZycDVEQ2JyNlN1UXJLZEgwUDlBNFlBc0Mwc3lxOWhkeHJEd0FIYTFqREJPVHJPNHhqcjRoS25GRUhzUjg?oc=5</link>
       <pubDate>Thu, 16 Jan 2025 00:00:00 GMT</pubDate>
@@ -463,6 +450,19 @@
       <content:encoded>
         <![CDATA[
           <p>West Bengal PDS scam: Former Minister Jyotipriya Mallick granted bail - The Hindu</p>
+          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
+        ]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>Former Bengal minister Jyotipriya Mallick granted bail by PMLA court in ration distribution case - Telegraph India</title>
+      <link>https://news.google.com/rss/articles/CBMixwFBVV95cUxOcFowRnl0UVFuRllsR21lai1YaDBxVXRBc3RjNEJ0Q2k4RHZBTGphaWRRWV9JTWJNR0ZNMVNHSzBjeW5DTUtkWmhjTC12UUt2UEg0TFI4R3JjSkJmeGxnVnlocmthTndFd1hqa2N4aDRCTTU5Y29SdVVpSUZtbjJ5VlEyZm9iWEtsejBjemc0Z0xrbHZyMXZoX1dmUEs1UF93cVNkdTRDa21XZWdBeW5FSXdnVTlhVXVVbVhYWnh6Tjc4MmNvNFk00gHMAUFVX3lxTFBHZmN0WmUzOHQ3QjJHdjRfWTY3R2tlRmRvNTZtY1BBX1pSTUhVRVBDQnN1cGJWdEFaU3Exa2xtXzBVa2RBd0JOUzZwRXdEdDlxelpnZ0dzeS1HMjYxRW9tOUpFSnZaSkhFcmJVS3htVXcyT0l3eW1CaEZaSURvOE01ZTZRWXZHLURsNkZvUTh4VUxRNklmMXN3ZWdXbFNTdzl0dFJCczFKcFVxTGVMQzJmQVBoTnhTVjV3V0M2RnNCU0RjOF9IajFfTXZ6ag?oc=5</link>
+      <pubDate>Wed, 15 Jan 2025 00:00:00 GMT</pubDate>
+      <source>Telegraph India</source>
+      <category>ration-scam</category>
+      <content:encoded>
+        <![CDATA[
+          <p>Former Bengal minister Jyotipriya Mallick granted bail by PMLA court in ration distribution case - Telegraph India</p>
           <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
         ]]>
       </content:encoded>
@@ -481,19 +481,6 @@
       </content:encoded>
     </item>
     <item>
-      <title>&apos;Changed circumstances&apos;: CBI withdraws pleas to transfer 2021 West Bengal poll violence trials - The Economic Times</title>
-      <link>https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDhQM0RydDduQkE2MC1nRDJ3VXhIMEFUSldWNFlFaVpROWJYYlk2LXp0SEl0cUluQWcwU0dWSXFIOHY3RXM2TmFZSnJyMl82TnFmdmZqbW5ydTRCcUNaWEcxNUQyNV9XZnV4TU9CcERILXJZTGFuZG1lR0N0S3k5TlNIblZzTU9tM1FRdXhWNjdHNExUUlNndWVncE5uZ0J3YXBjRms4aDhUcm1YaHZfQnRFQ05pWjVBZ2EtdXJsZWRoN0V2SUw1VzlaVWJ4NDh3NGdpcklvMm5RX1dXeWVZYWdLOUozR2NReERrY9IB8gFBVV95cUxQX19OX3JPVDRrbmI5VDNEMFFZWjdpdHFGaGFQeXY2aVlFbGNuYmdqN1pZM2E3aDN2NDVSZGtZd1czVzIxcmMzWmx5MTFRT1pCQjA3TXZSWE9CV0ZMUDhFYmNaeWtTREJ5OHZtbHNIdHNmV19jM3h2WGI5Y0ZoYkhzZW9xVVEzQWFzcVFveWJSemhkTVVick00OXBCd3RwTHg1RTRibzZyZHZoMU9UeHpCd251UDVLWWtGSXRFaWdaa3hpTDM1ZUhhVXh6d2ZlUE5MZFVZMEhzZERKc3g2T0dhMHZZcnJqaVZMajZBaFhVTGV3UQ?oc=5</link>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <source>The Economic Times</source>
-      <category>post-poll-violence-2021</category>
-      <content:encoded>
-        <![CDATA[
-          <p>&apos;Changed circumstances&apos;: CBI withdraws pleas to transfer 2021 West Bengal poll violence trials - The Economic Times</p>
-          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
-        ]]>
-      </content:encoded>
-    </item>
-    <item>
       <title>West Bengal post-poll violence: CBI withdraws 20 transfer pleas in SC - The Pioneer</title>
       <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3ZkTVVOTTdfNXJSc0p4d09zREIxVWFyejFzSU5GcUEzeHZIb09fNzBCRzltYUc5WXYtM0tGbW5tOFl3UkN0MDhMMlpSWjh0U3RPUThVUjBVeFdqWG10YzV0VXRYZ3kzNG4yY0RqLUFpeER4em9kNlhMS0VoekZ6ZVc0TEthc2N4SDRrSTBfVXVmNWR5NDlCR0paUmZVblNmMXdwZkdaeHfSAbYBQVVfeXFMT2xKekZtdWFLMUpyaVRWQnVsUC12eXM3blh2SjVoVWpIcnQ0TEgzeE1iODRIbi1CS2o4eDJKQlc3bnBxcFpWR0thRWRFSi1rT3N0N2g4cnkwRWR3RlNEdXh4bGxoRlJQYVNGWnVRUGV6cVZxaW16ZDdwRVlTaGpiSlN6SE45bE1Ic2gwMHBJWFowY25hb2xSNXdGbHdkM0ZDOUJUdTVVRjlFVm5zUEpQZzY2UW1TZ3c?oc=5</link>
       <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
@@ -502,6 +489,19 @@
       <content:encoded>
         <![CDATA[
           <p>West Bengal post-poll violence: CBI withdraws 20 transfer pleas in SC - The Pioneer</p>
+          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
+        ]]>
+      </content:encoded>
+    </item>
+    <item>
+      <title>&apos;Changed circumstances&apos;: CBI withdraws pleas to transfer 2021 West Bengal poll violence trials - The Economic Times</title>
+      <link>https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDhQM0RydDduQkE2MC1nRDJ3VXhIMEFUSldWNFlFaVpROWJYYlk2LXp0SEl0cUluQWcwU0dWSXFIOHY3RXM2TmFZSnJyMl82TnFmdmZqbW5ydTRCcUNaWEcxNUQyNV9XZnV4TU9CcERILXJZTGFuZG1lR0N0S3k5TlNIblZzTU9tM1FRdXhWNjdHNExUUlNndWVncE5uZ0J3YXBjRms4aDhUcm1YaHZfQnRFQ05pWjVBZ2EtdXJsZWRoN0V2SUw1VzlaVWJ4NDh3NGdpcklvMm5RX1dXeWVZYWdLOUozR2NReERrY9IB8gFBVV95cUxQX19OX3JPVDRrbmI5VDNEMFFZWjdpdHFGaGFQeXY2aVlFbGNuYmdqN1pZM2E3aDN2NDVSZGtZd1czVzIxcmMzWmx5MTFRT1pCQjA3TXZSWE9CV0ZMUDhFYmNaeWtTREJ5OHZtbHNIdHNmV19jM3h2WGI5Y0ZoYkhzZW9xVVEzQWFzcVFveWJSemhkTVVick00OXBCd3RwTHg1RTRibzZyZHZoMU9UeHpCd251UDVLWWtGSXRFaWdaa3hpTDM1ZUhhVXh6d2ZlUE5MZFVZMEhzZERKc3g2T0dhMHZZcnJqaVZMajZBaFhVTGV3UQ?oc=5</link>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <source>The Economic Times</source>
+      <category>post-poll-violence-2021</category>
+      <content:encoded>
+        <![CDATA[
+          <p>&apos;Changed circumstances&apos;: CBI withdraws pleas to transfer 2021 West Bengal poll violence trials - The Economic Times</p>
           <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
         ]]>
       </content:encoded>
