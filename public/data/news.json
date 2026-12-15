@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T09:22:25.556Z",
+  "generated": "2026-12-15T07:20:18.355Z",
   "cases": {
     "saradha": {
       "articles": [
@@ -44,7 +44,44 @@
       "count7d": 0
     },
     "rose-valley": {
-      "articles": [],
+      "articles": [
+        {
+          "title": "Rose Valley case: High court sets refund deadline for victims of the financial scam - Telegraph India",
+          "pubDate": "2026-09-30",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYkNoRHZJRTVyaEp2U0tidWxVSFV2b1I5NTA1RnlWZGM1azlvVmlIRjVhR0JhTTZDYkpIOUJwdVlpTDBLNUduYnlYY2dpMWpaRmdVRlNtYUNMcGNZZjZpTFhwQmY4SThidE1DSlNoT29QSkxXWFNPME5WaVdyNWRzbXFNcXZyTGl4Z0N4OUtpWk5LUE5hMlgtY08xbDdacldJNkpNS2VKQVFRYS1iRnlwUG9XNlBSS21fUnkxbFVRSmhKVG1sN052ajJpT29yUWZuTk5GamhlVXZKQ21LZmkxc3phTTHSAeoBQVVfeXFMTnlpVVZGQzMyRHZRZnFnSUxZZ191bVhuOVdoRFFMcktuYmZ4ZDNOTjlIODJWa3RPcU51N0UxM09TN2ZuUjcwUHgxa1F1c3JUaDNRMUlPQ1V5b3E3UGlJX3k0WDJHeHpwbjFyZTRQRjBUTzNiTENzMHZyQ2dtTDhIak1OajduWXVpTlM4dnk4WVVLZG85aXc5RG9ueF9JQjJfbTRPQzR6eVRGTnoycTQxRGJIcVdtclFzUVE4S2RFU1ZnYkFmQ1BCWnlJTTNrVXBIRS1HbExUYW50aDZyd0RmWHRtZ0lsZWNLMjV3?oc=5",
+          "source": "Telegraph India"
+        },
+        {
+          "title": "Cal HC Grants ADC 5 Months To Dispose Of Ponzi Firm's Attached Properties, Slams It For Slow Work - ETV Bharat",
+          "pubDate": "2026-09-29",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWZ4WU91MHNLZmpPYjFNSnlsWDdTc2JMMlZ5T25OS3VUaTlRS3JkRm1TZGcwSFNfRl9GYTluNlRtSlFVejBZOUFGS0d2WGtjRGJ3XzhQZ0RvU2dkSGIyZ294bXlzTHZnUjZFTk9GYVFyZUppS0tHYUJSckZRano4cDdjclpfWWxlSklNVTY4QzBqMGZZRnVKLV8xajZtV2JiRmFBc1ljOENIaXBzV3VMQzNhYlM2NU1FeG03NUlmYnZWWWVta0ZZeGhhcHNfNk5GOU00RW5YZkJlYUppbkk4aHBuUmVfdXZkQ0RrV1pR0gHzAUFVX3lxTE53YVZSU0dPQlpZQXNsWkEzaG00U2ZXMEhxdFoxaFYtb2ZFRnlVeGFPcTRNWjI2SkhHQzlJQjFUZGR5bk1kZWZlcTVnV09PWGl4aldoS2xlMVJXbTdKbkxIdk80dFp5SDc5aE9PM3ZwUlhiVGJpTVk0MTk1MHhfZFVkdENpdnpNTmNsdW96RFRiYm1SbXVoOEVPUDY3Q09aVXExMzVOV1p6MXRqZk9rampsSVFEMlFRSXE1b1d0VmxDa2gyTS0xMFpzdF9oeTN2VjR3bHRFVlE3bVNwYVpud09CZWU1dGpwdko2dWlZMzV0dm9IOA?oc=5",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "West Bengal: ED disburses Rs 127.69 crore to 1.73 lakh Rose Valley scam victims - ANI News",
+          "pubDate": "2026-04-28",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOU9fbVpoN1RjWUdaYUFaVjNTVERaRTVqRkM2a0xhNHlCbWdyOS1pTTlyWTVaRTRnVmhTM1l1SVRFVHViUy02eW1BdG5aZXhQQ0dWZENMeU0wc0tsSE1wbGlwUXdOM1ZxdjllUERoclRyNjk4Y3doTHdsTFlvRGpHMXNrRUFDZ0hRUEVRejV1VHpJbmh3Y1JveWR6M045WFNERWFhWmRlQ2laNFpPcGRrQmZqVlo4TXlsVUswSnpDQURfUm51M0NiOWRVWDgyRHNUUUV3eXFYQ1k?oc=5",
+          "source": "ANI News"
+        },
+        {
+          "title": "Rose Valley Scam: ED Returns ₹127.69 Crore to Over 1.73 Lakh Investors - Moneylife",
+          "pubDate": "2026-04-27",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjUwcHV5Yl9rRVBwQ1BDYmNLWnk1QTN6bnVuU1hHQkZIdV8taExkXy1PSTlnZnJqZk1UQ1hBVnJMZ2NXak83ZVJtV21XMXBROFlZRi1SMGoyNXhteHl3ODVvUm5ZTlJ5Q0dRcW9oVEtERTBlMkdYZ2xTT1FXN2R1d0wzVzdEamNGUDdZNzNqNW9hMUNHUGVwWWtkUnBJbXU3Nkg2MzNNdUZuSVFKcTZj?oc=5",
+          "source": "Moneylife"
+        },
+        {
+          "title": "₹127.69 crore has been restored to victims of Rose Valley Group scam: ED - The Hindu",
+          "pubDate": "2026-04-27",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDFRVU5aZ25nYU9hRjFyZlRCOUttbFVhR2hydGxvLVZacF9DMXEyREdGc0dkQUNPTmFlUW5OY05zenpCbTlqYW9lU0Z4Z0x3ZGJuaUx0ZGo1TXA5UWpraElBMXVVazhsS0NXRUpXNm9pNXdTNUxiYVdwbjN3X3BmcEJUZ2c1ZDE3UmhSN2JxVW54OWJnY2IybklRYXlhMTJhNXJOVzFQUXJCUmdid29mTTBZSlgtOWI5bndCejVPRGx2Y1lHOUgw0gHOAUFVX3lxTE5rdWVVeC00dXI1RTZOb3BuNlNRNlVFcXBtNzlReG8xcFFnTFdxUkxHU2ROUnpTYVV5RVFfcmRIazFZaWYtWThOQWM4WDA3TUgwRjdCWmJ2Q2cxVFcwZ1RDbDh2LXlnM000dnc5MXBfbFF2WkFtT1dkZXhHb2NGZmFQQzBwdTVXQ29iZlpkTjZJdnQ3eW9nclJVd00zVmNGQ0tNWDl0Z2RRejFFc3YwNlpGc1ZkcHlXRUhTUkNiVEI5bzlNVHVJNlJxTlhfSV93?oc=5",
+          "source": "The Hindu"
+        },
+        {
+          "title": "Rose Valley Scam Case Explained for CAIIB BRBL 2026 - PW",
+          "pubDate": "2026-04-07",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16QWR2b0hsZjhVMWRrNlVEUnF4OXRNUXpuX3l2UXVETGgzY0ZOZEZPb2U4WE5HWGVRcnAxb0M0QndQQk12ekhQYkgxZmN2elNkc3lTWHhOUW5tMVFqS1ZNTk9DT0VtRURfNWhxb2VQbC1xemhlanFYYQ?oc=5",
+          "source": "PW"
+        }
+      ],
       "count24h": 0,
       "count7d": 0
     },
@@ -69,6 +106,12 @@
           "source": "The Shillong Times"
         },
         {
+          "title": "Sanjay Raut slams Suvendu Adhikari’s rise to Bengal CM, raises questions over 254-acre Mira Bhayander land case - The Indian Express",
+          "pubDate": "2026-05-10",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMVE3eFJhaXptVjZONmx3R1JTNkJmVkNZVDZ1RnU4N1d3R0JDVmJQNVhpNWdROXBIRUpwSzR3bjhyVzFRVUtGTTBQaU8zRGlFbTFJUWpKMDh2RFZQYXBZbmRPNUNkTm94cVgzdnQta3hXTUpweS1lTnRObk9tS0ZTQUNRcHVQbVZWWmlRcVJiODRLOUFXQWZSYnJQUW5YbUdaVXJqVGdKc3ZZMzJOZXAzTUZvT2s0a0h3aUpjYUg5SkN5UjR3TkpSc1E1MlMwZmJ2QzhuRG5LZk5qdFJ3MFBsbVpXRFNySHFGeW1LTF9CQ090M2E0V3FtaDV0ONIBggJBVV95cUxPaVlRZnF4S2FHRzhfRFJfcnRYLU9XNkhEbWxsQ1lDa19lNHFXN1dJVnVVcVl3aFZySWxETS1nak8zbURYZl9QbzYwUGJZazJqMnl6MmRsalBSd0VDR19KMHI0ZFNIR19xTDNzVDByWlg0dEZuU3R2RXo3R2d0ZE5fRkdfQXVqS2ZYdFRJcmZ0Y25QWXk3RVhod2YyQ081Z29IX0RtU2tsak1FYjRlNU9QeHFxS3VxMTV2dEhCOHBGeE4xT2NfLXdRV0tqV3NmTnNvZl9NR2J1UHRxdjJvOFB1N01RTkN1V1pQRXhTamZoV0RLOXNxRkE1dnFiM2dFNHdMRVE?oc=5",
+          "source": "The Indian Express"
+        },
+        {
           "title": "Suvendu Adhikari’s Affidavit Revives Focus on Narada Sting Case—Putting BJP–TMC Clash Back in Focus Ahead of 2026 Bengal Election - NewsGram",
           "pubDate": "2026-04-05",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalFfUnA1MHZqM1dnQWVFR2tWdTktQWV5aG53Q2pwNjZna2FiM3JrZEppNTJwRm8ySVpEbENjd3VyVURrQU13Q2RJZmxhOThTR2Ewd1J3QVp2V2xEUzFtS3p4RlctRVRWMDBGMF9iZ2tUU3BXVmEyTWlwcW5VZC1aT2FHVHhFOTFJSGNEU0dZUmNETFlyTHh4OV9PYkQyeVl3aGgtTkRMcl9JSDJhR3lkZFNkaGFuSUQy0gHGAUFVX3lxTE92SE44X196aWZFajdZUlJzSjlzTlZMNzVNenNmVWFUUjIyVHIxSTBHNXNobGJBbF9HSmlPY0V5MVBoTXBPN3hYV2RIU25UakdyZlhIRFpDaWxfb0tFZm9YSHM2aFRDSUEwVHNmMnhITUdpdS10TEc3UnRJbnpwRU9jTllzdG5UdGtYMzJSMEhkVzFxREg1Z19tODFBOTZoaWFYUDFzb0lzSnRSMHJnc29pWTdUcjZ1OUJuV1RsTldRS1dFU0diUQ?oc=5",
@@ -79,12 +122,6 @@
           "pubDate": "2024-08-07",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN0hiYU54dXdLMVNNUXpiUzNYSHdKY2ZNc0VtY2NvT2phMUk3WFBTRDNTRmpoVUM3SFJYQmRjT0Z0WHdMb09PcGZwSkNHOWFfenA4RjhZOE5pM2sxblZLRlpoZ0R0RFFSSEVJVVFLNEFaVmV2cnBYb3lTYlFfbnk4MEVWSzNGYXpJLUxoNnphNWtWbUQyeEVhSmlzUnZwc0RGNXJCSWZaWFNJMGxKbHlZLTAyT25oMzVWUXhGOEUtTdIBxAFBVV95cUxNdlpzSDhOTXBUZW82enNLS0J3SklTLUVoeXVHX1cwX0VhbVBVVkFHYVozcDFZd202SVo1RElfVEN2X2hBYWcwYkE4c1RWY19DODZRMjB5UDh2ZUJYbWZyTkFzdk1SV2VuQlFwdU56VXBCQXFZNENvaVJFT00ybENtbnRIemVSQy1qUXY2LUJKSWFYdEdhdUFGYmViTE9MNDhCVkh3cjkyQ1BZTTRsWmJXQXZtN2hqdy1Gd0NIajl1WEhfUkdU?oc=5",
           "source": "India Today"
-        },
-        {
-          "title": "Narada sting case: CBI summons Mathew Samuel - ThePrint",
-          "pubDate": "2024-03-27",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelhZVjg0MkhtZmpoa3dpTDlnOTJMM2Jxc1F6V3JRbTJaa3JsSkRpSW5ubURrUEhMdi1ETENyb1JJVm1Tb1JQck9nRjg1MzNBRHJPODd5V2FaUHBKb3FCYkY2VVVuRUk4TnVhY19ma3NWcVpMUHE2VnltS00talBqcnV4MXbSAYoBQVVfeXFMTjdtS2RJM2I2Y1hzelBYTVRmbFhBaXFhbTJ5VXBNUUlMNXJNWXRGaE9YcllZNGljVnd3VDBSbzNnd0pyMTlyWVlNS01wYUJ3VG9MVDl0M2NLSmhweGVxX2tNN040bi1pUVBDTVQ1dDFEMTlhbFlXZEhtMUJFVU1XYml0SGFSa0Z0YXJ3?oc=5",
-          "source": "ThePrint"
         }
       ],
       "count24h": 0,
@@ -117,23 +154,60 @@
           "source": "LawChakra"
         },
         {
-          "title": "Bengal SSC Recruitment Scam: ED Alleges OMR Manipulation and Paid Appointments - The 420.in",
-          "pubDate": "2026-08-25",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLTRLT1p6NFdienl3MVE5WXlEQmVfSzltUHFZZ0NBcUJhTlY4ZXlqc2ZnLWRSLWdRRmFVZVhYT2JhaE5ZNmRCRGpmTk80Mmp2aDRDZ0FUQ3QxYnRIMXZyZ0cxZnBsbkNwaUdWVmdYTmhfWEdCMThTZnRFZlhpQWVJejQwc3pId3NIMW9yeXBpVlhOWHZwTTdB?oc=5",
-          "source": "The 420.in"
-        },
-        {
           "title": "ED files fresh chargesheet in Bengal SSC staff hiring 'scam'; names Partha Chatterjee, Kuntal Ghosh - The Pioneer",
           "pubDate": "2026-08-25",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQanFSYzVZd0o5MkcxMktGV3pxUW9OT3JsdEZJUWdFN0lsdlE3ZzBNdW5nWGk5OXRfcVVsVl8zdXUyUi1sQ1ozNjFSWi1UYmZvTzJCLV9GMzY5TlkzMU9ZYkp5S0lHVjFUSHF1T1JoZEZ3R3BsVkVrV0QzaElRR094NDQ1b9IBkAFBVV95cUxOYWlYZ0NqbkRkcXNsaXBwd1VyTzNaZHN0V1Y4VFlKZmF6UXRpcktJb19TT3JLNXlCTkhCNWdTaGlOZ0lkWm1KTFplLXRULUJ4RjNfU3dmeXFhYmZ1VFdyQmJ5V3pNS2RBOXdtbGtUR0J2cmZZSU5CMkJTMXVrbjJZWmZkbEtEUW5wRWdndk1jVUs?oc=5",
           "source": "The Pioneer"
+        },
+        {
+          "title": "Rs 10-20 lakh per post: ED reveals ‘rate card’ in Bengal school ‘scam’ fresh chargesheet - The Indian Express",
+          "pubDate": "2026-08-25",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0Zxb1dabzM5WXZPeHhFQ0dMRjdEdDJaX0xQbWtKaUlYWERuOFQyZGhiZV9ZT3A5d01yN0F5X3BpTnlicFdUMEk4TFg1Tm0tdTNmeUZtcjI1WTRMMldRRl9YS05KSFd4LV85RGxUcFlBUGhTaUNOVm1EclJ4WEMyUW9ITWR2eS1UQzBnNkg1Zk5neUZVUVpia194WU5WUjVrN09aNzFKTjZVMWtrRkZXRm9DWnUyMUNqVFNtU1NVONIBxgFBVV95cUxNY1k0elZqZm16UTdUTFllNFpPRU9qdTMtd050bVhhdmFldVdOVGFsWC1KZ1c3OFZKaHV3eWpDWWlWUlZYMm5FUkdQckx3NEhCSDNPaHBDTHFKSUZ5NlkzQjVnbW1mRno3U3JxdlpLX3VnUHRGSEtRUzB6ZlZBa3gzTERQUFdqS3Q1MmozVk5Edlc0MzNnVk1hbkJsWng2X3pFTVdLUi04bjk5T3AxajZMNjIwU0dUSUY0cFlpZUdzX0k4d3Bza2c?oc=5",
+          "source": "The Indian Express"
         }
       ],
       "count24h": 0,
       "count7d": 0
     },
     "cattle-trafficking": {
-      "articles": [],
+      "articles": [
+        {
+          "title": "Birbhum clerk remanded to 10-day judicial custody in Tulu Mondal case - The Statesman",
+          "pubDate": "2026-08-25",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWN4TkF3NlBJbmVTbDBDTjlfXzB5ZmZxckJtRy1BMFUzUXZwZ3dURGNuclJNSzVCTHJ4NUotSWlhX0ZhckxYSTZTWDAtMTJZZW1NR2s5dWJmczd1bzd6S1VhcDFYMHgtN2NZVlAtSDZTTkticklLWVRESDhCTkZhaVh6dDBoMXNHT2xGLXozaVV2bXFCd1ZmSDlCREVXWFhZR25UM3lqdkFiXzktTDd6RnRpakNPYnJPQTVDeUNDS2JpQ1FXalN6N9IBzgFBVV95cUxQbHpEUVhfQllLc0xtSkt6X0J4cnlNdExMdnc2NjhRU3drTWNoRmx1anVMbHJBdWxzeWE3Y3lSbzRndS12VWJyWnlydHgzLW9fTGRLX0ZkMEpjaENsNC1pWGVGTGFpbTBhQVlFcWpaN2x0T0pnTjNySlhnZmQ3QUE3cDIzZ3k1d0YzT0k2TDFXWWFSWHEyMGpTOHZVYjN0TzdVbG9IbjNOM0Y4Ti1sTDFKZFJ0MlRNQkR0blZtR3BCUXBFNVFtZS1HOWRFY0I4QQ?oc=5",
+          "source": "The Statesman"
+        },
+        {
+          "title": "Tulu Mondal case: Court extends police custody of Suri land office head clerk - The Statesman",
+          "pubDate": "2026-08-23",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNakpJenVxMkFBdFdFTy02MXlENnZFOFkyMUpsVHpHZ2czV01IZk5QWkFMWjQ4VDVETnZ6SGkxeWhSaDRmUnNVWmd0RnFncVlteGlfUW5BTzUxZjNSVUtRd0c4Y0ZLeEpKSEZCRWFmVXpJeVkyYjh3RTJhNG9fSkhVdGxmY1p4Smk1bExOWjhoRTJSd0J6WEd0TkFWbU1qQkNMN24xNW9NQW9kSWFMTDM1YWJuWlU0ZENsellEd2VaV3M5MDJFRzd2cTlZVWFxM3NjRkHSAdcBQVVfeXFMUHBhMVVFbjgyd04zLUhzNXVqOXgtMUdDVC04azhEVlZQazliczNzSENiU2Npd3VxSHZNdi1fdDRjYWhpZ2NjcFFkRnpHNVF0NkVFYXF6X1pFUGVVZXU0YnNRejVGb2h6anZrOWVjVHQyN0VFQkowTHVoanlnQTFsVHE2OWxTZEI4ZTBxOF9CcjVvMFZDdzlNZ0Nyc3N0LWZfTlBrS21Ibl9wTHozQUktdkRYQ1d2NDRkNUJLbndYSWhKNVRGTFZnVmNHeFhoQjlRTUd2X3NHUzQ?oc=5",
+          "source": "The Statesman"
+        },
+        {
+          "title": "Pakistani currency, 150 land deeds found at TMC's Anubrata Mondal's ex-aide’s house - The Times of India",
+          "pubDate": "2026-08-17",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbzJmRllKUHZVbEd6VUVIc19VWmJWaGFUbjFIOGVQYmh1eWxHcFA1RG56ZzdldVRhRjhDUlJXZEp5cXFpaDlRd1VoS0lpZFV4NWYzSF9RVXlQd2NSSjJ0NHNxYmFlNGxPS2VqUEZOclFMRUNOdzdaUmxtZ3o4X0xRMjNQMjdfQjBqeDJwckZZNUNpVXZiRjcwSl9zcUpXX0Y4eFczQ2pESWh4RldOTnRLaGJPbkxCNzlBdGc4UHRTZ3k2eEVGX1JSZURyaGxJMXhjTWZLOEdiRlhsTVZUb1HSAeMBQVVfeXFMUG5PXzNtTF9xZWV5V1VZTk44LTlYdjREX1AzTm1UQ3RHTjl6VkxFSnM0ek1YZE1ERmEyNnc4VXRlbENSdF9tek5QcTBEeU9kd0w1elFjY21HQnhrekFDWWVHQ0dKOERPcjhNQWhXN25JOVRYSUZpaEp4MjlFN0RZeFJVTDR5RGZ3bUxOVmZrVF9fOS1UV3JZZzMyYVBIT2dPSDRQSjhlQTBNZTRnMXlQQnl3SlFkMXJzNXNVRXZQeUdFbmtnd1JaSzB3SUNyQ3RQMHNNRHlJUHNHcW5oejBlclM3Nk0?oc=5",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Birbhum strongman Anubrata Mondal’s bodyguard sent to seven-day custody in Tulu Mondal case - The Statesman",
+          "pubDate": "2026-08-16",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUTc3d1FzRXlNbGZDNGRZSl9kN2g0ZHJuQTR1TWp3MEo2RS1HYmFjOXd4QVJIT1l5VzR0MzQ0SWRsTXVmMFgwZWFKN0dXNEQtaEVvLXhoTWxLaFlyeWZEOUdfR2FVYVUwOEhwV0tBUnJ1TTNsc3Qxam1zRGFOcl9KM0U3ZkVHcTgzVS1qWEtzNnVQRGdQYjdIc09GRUhxNGdYa0oyWGNCRVRHcDBwWXRDbkRxMk9pbWdwd3Z6alBQaERMSlpROWl1am4wYm9XMjR5dC0zOVpxZzhGS2liYkRGdmNCbDnSAeoBQVVfeXFMUERqVGVlM0xjWGt5NUJLSGlMQkdkN3AyNTY0QmF3UHg1dHFJdFI0T21DRFRvWFFsNHdvQkdNekZkMDlXaV82Z2FhdmtJdVI5QnItdkRlLXhTb2dGTE5jZUN0LUhFNUFBVjRwU1VHUWdsVXhmdVp5R2w2b0Y1MzZfenExODZwcHVWM2cyMXNDbXhfQUlYTm1JUG1uN2JMRmNEamt4Tm42VXhMV29Tb1NYUWpaMDBmVWFndEN1dDJ3T2FSY3BCOHRkOVEzeW5QdTRXMTFsLS1qZWQ4VXJHc1ZHODZiLVd0cGd1eTJ3?oc=5",
+          "source": "The Statesman"
+        },
+        {
+          "title": "Absconding Birbhum Stone Quarry Owner Seeks Calcutta HC Protection From Coercive Police Action - ETV Bharat",
+          "pubDate": "2026-08-05",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOGw1WThvMHkyZ0NMY1lpWWp2VFA5T3FpbFA1d3ZfYmFhdkZMWTBjQUlOWXdnS05QdXFlMHQyeWNhQ095aGNfdEhKd1d4azBUSzJnWGVrcWFMRUtNV1BIem1nckVjWUtMRDhfblVVaWZWVWxuV2Y5NERQaTJKTzdPRTJ5YW1lc2xVbElhOHU5LUpMNTlEc1VHbC1TcWZTRWhCS2Fzb1FPTzdEMkpDSnV3TjZVV05RUVFNS1UwS2ZpWHlYeU01Q1ZvYkR1T094dFFpaEJKcnJVQTJkY3Fn0gHiAUFVX3lxTE5FcGthWS1JZVlpdFIwU0dwVkF6MEh1X1J2NURFQmdVMWxYdU5rNjRhME5LaEVsMEV3UzZTSUVXc3dvdTBrYnVhS2ZldDMxTVFWb1NUVGliZjN4SDUtam9XM1FIVU1Kc1A0TGFGbGpYampPcF9Kb3FlNzJBRU1GQVVEUFhsRlRyTU5SMWo2eG5yVW5qWjFqR0F3d0lkb2ExS0tPT2FEbmwxOUJ1NjNmUDZUekFLS3lFd3FjYklSUTJVcDJVRUpRTjBXa09uSFZuT2drZkNCSHFDQ2NMb1Rxb1ZSNEE?oc=5",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "Calcutta HC grants anticipatory bail to rebel TMC leader Anubrata Mondal in extortion case - Telegraph India",
+          "pubDate": "2026-07-27",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc2E4SzhJZERfOEVyLTNnZkQ1TWUtbTBKcjdWUTI1S0tsUFFhdmd3RVF0aUpzb0dkdjc5bllHMDFWWGZ4MlFnYWN2QkJsUnFndnZGOUFlWlE1Nm1CdllFS3RlWm5HNTVRc0I5MlhEZ292QnRLN2swOTI1akpHdE9lOXFSUElUOEtvSkItRTM5NTAzdnBTTnRCLXg4akRVSHBqUVYtMDBzSTFoUzJrMEFibEhrNVlMQXppN3lxXzg0UUZ5REQzbXA5QlJPcTBwV0Q1di1QQkxrWkhmazFOZzNYYklYY1U2dWxL0gHuAUFVX3lxTFB2QS1KM1NtWUJhTjBWVEU2WkU1bVZ2VTR1QmVRbWtwa0Z4dUp4RU9PZVNpWFNIWDJ4YjVmN0RoaFhHQkdUOUdCWWttV0xMay02ZERXMWFzalg1RXlqakxuQXFkdVJmWWNUZDdNV3l3S21SVFJ2LXBLZVJYR09iak9hTDN0QWV6ZEpPaDN3dk1QRFgzQzhJWnZvQTM3VEctamVvTTBqYzJiRmlrSHllQk9vS3dLOXV2RlVhVUNLVFBGQlZnYVZ5dmlrSFlETTZ5RDlVMDlzVEdxdmFCRUFMWElvVE43NXFvNWxuVThZNGc?oc=5",
+          "source": "Telegraph India"
+        }
+      ],
       "count24h": 0,
       "count7d": 0
     },
@@ -152,16 +226,16 @@
           "source": "The Indian Express"
         },
         {
-          "title": "Prime accused in Bengal coal smuggling case residing in Vanuatu Islands: CBI - The Hans India",
-          "pubDate": "2025-07-07",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFNsYmwtY2JGZ0Q3dUR4OWdsU1dJREE3VzkyX1hoX3h5dHowam54endWeGtpNFY5OTNLTzgydzBTSjRiUGRzOXktVm82Q19vcElwVDZlTVYyM0ZhaUpjVGxFTXMyc0tYX2tUQWxDcERxZWVURW1fNDRLNm4xbDR0ZnIycDhPUG5JLTltWkFNdEFYUzVYMjNKOW81OFYxVW5zbVB1dGM4LXozRzRkVHp6dFFpby1UQlBFNkUtX3U3eW9TcVHSAcgBQVVfeXFMTldVOTduOElXSlVfaFlRRVBFblpHUkhUMVhUOFhSX09lZDZlekpEcUFZYkMyZDdtd0NVYnYtNTJYTWNFTU1wZXBsOHdkSzZ1X1RHTGFfb2FRRmxOSG1XejZJRFNIWU9WcVh5M2xSTzUwallJVm9LdmRKa3NOc0hyeWM0cmkycEhIRkU5WmE4cEVORUpVeWZudjRxLWNJS1dsdDJaamF1ZWdqOXRLdC1nR2t5UjVFMlJxVFVvMkxxSE5ZM3JjWDU3VzE?oc=5",
-          "source": "The Hans India"
-        },
-        {
           "title": "Coal scam accused Vinay Mishra hiding in Vanuatu under new identity, says CBI - Daijiworld",
           "pubDate": "2025-07-07",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FdmkzLWtmblJHZW1GbFJ4X0t5UFdlWWx5d2hjcXV0UUwzYTBWcC1uc1hqckxfajlyR0dVTGdra0xpSmhidXhROGVLV1FPVUlzZ1FHMnlaOTg1eXFmallCeC1DMnoyNjhNLVE?oc=5",
           "source": "Daijiworld"
+        },
+        {
+          "title": "Prime accused in Bengal coal smuggling case residing in Vanuatu Islands: CBI - The Hans India",
+          "pubDate": "2025-07-07",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbFNsYmwtY2JGZ0Q3dUR4OWdsU1dJREE3VzkyX1hoX3h5dHowam54endWeGtpNFY5OTNLTzgydzBTSjRiUGRzOXktVm82Q19vcElwVDZlTVYyM0ZhaUpjVGxFTXMyc0tYX2tUQWxDcERxZWVURW1fNDRLNm4xbDR0ZnIycDhPUG5JLTltWkFNdEFYUzVYMjNKOW81OFYxVW5zbVB1dGM4LXozRzRkVHp6dFFpby1UQlBFNkUtX3U3eW9TcVHSAcgBQVVfeXFMTldVOTduOElXSlVfaFlRRVBFblpHUkhUMVhUOFhSX09lZDZlekpEcUFZYkMyZDdtd0NVYnYtNTJYTWNFTU1wZXBsOHdkSzZ1X1RHTGFfb2FRRmxOSG1XejZJRFNIWU9WcVh5M2xSTzUwallJVm9LdmRKa3NOc0hyeWM0cmkycEhIRkU5WmE4cEVORUpVeWZudjRxLWNJS1dsdDJaamF1ZWdqOXRLdC1nR2t5UjVFMlJxVFVvMkxxSE5ZM3JjWDU3VzE?oc=5",
+          "source": "The Hans India"
         },
         {
           "title": "Cal HC: Coal scam accused Vikas Mishra granted bail in POCSO case - ThePrint",
@@ -212,10 +286,10 @@
           "source": "Telegraph India"
         },
         {
-          "title": "Jyoti Priya gets conditional bail in ration case, walks out of jail - The Times of India",
+          "title": "Ex-minister Jyotipriya Mallick gets bail in ration scam after 14 months in jail - The Indian Express",
           "pubDate": "2025-01-15",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaHUtVmhpRmVMOVo1VE1mZWUzdzNPRHR3eGF4VE96ZW5Td09EU2NSUmlFVXR2azNlcTJvTXlMTVFqODJjUUhpYmJYSl8zRFNJc2EyS0NxM2Zwd1VPM0stRzBMZUQ1dEpZMTFpZGNfVVdyQVlERnZ4a0ZGdVgzT051cWp6SEZiMG9vZHlpckVvbktKMVdweC1lSnNtUGNEbGNDaXpsWmxYdjFIWXJJRlBUVTN0RFFYRHF0SklFTkhWdkpyeGpNUlRDdXlWejFUNWZDdWFaR3FTZnTSAd4BQVVfeXFMUGlyUWoyVHVHRFpBaFZJa1phZU8tMHRHazZWUjc5YTdPRlViMVZMbFI3WTAwRFIzSC1vb0puYTAtcHNHQnJFQXFLb2NYTWhJU3pQNm9pSWFpc1lzNFN6Y29KMDJ5a1Q0c3ZFMHJjc3R2Zml1ZTVvdExqZ0VGTmdkNUcxd3REQ1dNVzRlZkFWbHJzOFE0Y1NhVmVENTRpYUpmOU9sU0p6d3pHSWc2bmo2dHBRLXduZTRZdS1fbDJ1MlUweld0ZFJXX0ZYZXZKYnFpdGlmN0tmU1hMZ3owemlR?oc=5",
-          "source": "The Times of India"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGRwMGI5dGdPcTNoSU5JbWVIZVM5SVNTbTcyTHZVRldHcVFOOU43UzJiTVdPVHZtZDdHMmR4RlR2VjMzRjlESnl3TVRDUVJaOFNTVkV4dnFlRTBVX19fSGlVZko5eHBMSDdydEJQU3BYX3lTbXZqclRMVGtGV0VsdkY2ZjdvRTJST2M0Q1pkUXZPbHNIQlp6cmpOVGJhMXJyWVRLeE92X27SAa8BQVVfeXFMTlJiTHFEb1hsRlBELU5wbk9aQktJR2pNVzlUcWNBVEUwby1LU3Y2TUZiSVZxMVo3V1NHS0xFN0xqVUNzMFNqNG9ZbElVSjdYS01pLVBtY0RtcFRDT04wTmMxa2xkY2VnSGYtVDE1a2QxQzZLcHlncjVFWjlkTW1rRV9LRWltS05RUUl2RnZpd1dZSDJKWXdQX1hmall5T3J5azdxVzdQcEVsbVoweHVtRQ?oc=5",
+          "source": "The Indian Express"
         }
       ],
       "count24h": 0,
@@ -224,22 +298,16 @@
     "post-poll-violence-2021": {
       "articles": [
         {
-          "title": "West Bengal post-poll violence: CBI withdraws 20 transfer pleas in SC - The Pioneer",
-          "pubDate": "2026-10-29",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3ZkTVVOTTdfNXJSc0p4d09zREIxVWFyejFzSU5GcUEzeHZIb09fNzBCRzltYUc5WXYtM0tGbW5tOFl3UkN0MDhMMlpSWjh0U3RPUThVUjBVeFdqWG10YzV0VXRYZ3kzNG4yY0RqLUFpeER4em9kNlhMS0VoekZ6ZVc0TEthc2N4SDRrSTBfVXVmNWR5NDlCR0paUmZVblNmMXdwZkdaeHfSAbYBQVVfeXFMT2xKekZtdWFLMUpyaVRWQnVsUC12eXM3blh2SjVoVWpIcnQ0TEgzeE1iODRIbi1CS2o4eDJKQlc3bnBxcFpWR0thRWRFSi1rT3N0N2g4cnkwRWR3RlNEdXh4bGxoRlJQYVNGWnVRUGV6cVZxaW16ZDdwRVlTaGpiSlN6SE45bE1Ic2gwMHBJWFowY25hb2xSNXdGbHdkM0ZDOUJUdTVVRjlFVm5zUEpQZzY2UW1TZ3c?oc=5",
-          "source": "The Pioneer"
-        },
-        {
           "title": "'Changed circumstances': CBI withdraws pleas to transfer 2021 West Bengal poll violence trials - The Economic Times",
           "pubDate": "2026-10-29",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRDhQM0RydDduQkE2MC1nRDJ3VXhIMEFUSldWNFlFaVpROWJYYlk2LXp0SEl0cUluQWcwU0dWSXFIOHY3RXM2TmFZSnJyMl82TnFmdmZqbW5ydTRCcUNaWEcxNUQyNV9XZnV4TU9CcERILXJZTGFuZG1lR0N0S3k5TlNIblZzTU9tM1FRdXhWNjdHNExUUlNndWVncE5uZ0J3YXBjRms4aDhUcm1YaHZfQnRFQ05pWjVBZ2EtdXJsZWRoN0V2SUw1VzlaVWJ4NDh3NGdpcklvMm5RX1dXeWVZYWdLOUozR2NReERrY9IB8gFBVV95cUxQX19OX3JPVDRrbmI5VDNEMFFZWjdpdHFGaGFQeXY2aVlFbGNuYmdqN1pZM2E3aDN2NDVSZGtZd1czVzIxcmMzWmx5MTFRT1pCQjA3TXZSWE9CV0ZMUDhFYmNaeWtTREJ5OHZtbHNIdHNmV19jM3h2WGI5Y0ZoYkhzZW9xVVEzQWFzcVFveWJSemhkTVVick00OXBCd3RwTHg1RTRibzZyZHZoMU9UeHpCd251UDVLWWtGSXRFaWdaa3hpTDM1ZUhhVXh6d2ZlUE5MZFVZMEhzZERKc3g2T0dhMHZZcnJqaVZMajZBaFhVTGV3UQ?oc=5",
           "source": "The Economic Times"
         },
         {
-          "title": "CBI Withdraws Plea In Supreme Court To Transfer 2021 West Bengal Post-Poll Violence Cases - Live Law",
-          "pubDate": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkpMZWVZVjFNSm9vS1ZQY2tLWHJDVzhvS2xIVnhSWE52RUZzYmxiOG05YmV4dkI4VlhVanU2bUhmb1RWRFprYndseU10UGhtNllhT0VXaktTa3l1c055R2t5VmkwbExCa3BDNGZ2ZGJFRzlHYkZUakNzN2dUdXlSS3c0U2hSVVVEdFVvVndEMjNncXJ3cUU5QTZ6OUd1MFJhWWNSN3VObjl2bm1VZ2pUVnl0aTQ0Nk5sU1c1ZGw1OHhuOWZwQXZsTmE0TdIB0AFBVV95cUxOOWxERDBFWTJOTjByQ3ZpR3QzMWpfVVFYMUdsZ1dGRVF1UERidUZXak5feXJESl9IYTg5bkUydndUREZmOHN1alJkMzRSZV9fOEJObGJJNnFKb1IyUWVzZXgwLUFCLTkwZGZuX0t3eHY0dUpjZV9zN0NKZHJuQXJ0Z1NnNGJxN2ZjWTRCQVBnTmZtM20xaVpUSEFsNXlPOXRmWjFYRFpFby1pc3JrcUVsWG5qVm5ZbFpFeTlKYWtNeE5WY3pZeUI5aVQtUXdDXzM3?oc=5",
-          "source": "Live Law"
+          "title": "West Bengal post-poll violence: CBI withdraws 20 transfer pleas in SC - The Pioneer",
+          "pubDate": "2026-10-29",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR3ZkTVVOTTdfNXJSc0p4d09zREIxVWFyejFzSU5GcUEzeHZIb09fNzBCRzltYUc5WXYtM0tGbW5tOFl3UkN0MDhMMlpSWjh0U3RPUThVUjBVeFdqWG10YzV0VXRYZ3kzNG4yY0RqLUFpeER4em9kNlhMS0VoekZ6ZVc0TEthc2N4SDRrSTBfVXVmNWR5NDlCR0paUmZVblNmMXdwZkdaeHfSAbYBQVVfeXFMT2xKekZtdWFLMUpyaVRWQnVsUC12eXM3blh2SjVoVWpIcnQ0TEgzeE1iODRIbi1CS2o4eDJKQlc3bnBxcFpWR0thRWRFSi1rT3N0N2g4cnkwRWR3RlNEdXh4bGxoRlJQYVNGWnVRUGV6cVZxaW16ZDdwRVlTaGpiSlN6SE45bE1Ic2gwMHBJWFowY25hb2xSNXdGbHdkM0ZDOUJUdTVVRjlFVm5zUEpQZzY2UW1TZ3c?oc=5",
+          "source": "The Pioneer"
         },
         {
           "title": "CBI withdraws pleas seeking transfer of 2021 post-poll violence cases in West Bengal - The New Indian Express",
@@ -248,10 +316,16 @@
           "source": "The New Indian Express"
         },
         {
-          "title": "'Changed circumstances': CBI withdraws pleas in Supreme Court seeking transfer of post-poll violence cases outside West Bengal - Deccan Herald",
+          "title": "CBI Withdraws Plea In Supreme Court To Transfer 2021 West Bengal Post-Poll Violence Cases - Live Law",
           "pubDate": "2026-10-28",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNndreDBMZC1TX2JVTl9ZU3VuS3ltMFluVklndVo4cnFGNE9VRERtQlBEVDlyaHVKVWhnTVhYc08wTEVZZHlpdHdxZ0pSVHVuVXpZQ2RYb1poTXU5SDMtSmUxNEktNXRRTXhISDZBa3FZVHpFRkRUVDN2NkdXNjNPSm5rUUNjQ3VtaHpNSHh4X3l5NDVja0tRVHgxMUIxSmMzOFVBN1lyWUQzaHRSTXU4amwwOVJGdkx6NGhBY0FGTjlhQ2Vic01Mc3VkanJBdlRpbjhVZkMxMUxQeldLTWtzdnVxbE01VGpxSlBCaGFReWRaQVFObW40SEIxbjdwVVhvcTY5TkdrQko5Zw?oc=5",
-          "source": "Deccan Herald"
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkpMZWVZVjFNSm9vS1ZQY2tLWHJDVzhvS2xIVnhSWE52RUZzYmxiOG05YmV4dkI4VlhVanU2bUhmb1RWRFprYndseU10UGhtNllhT0VXaktTa3l1c055R2t5VmkwbExCa3BDNGZ2ZGJFRzlHYkZUakNzN2dUdXlSS3c0U2hSVVVEdFVvVndEMjNncXJ3cUU5QTZ6OUd1MFJhWWNSN3VObjl2bm1VZ2pUVnl0aTQ0Nk5sU1c1ZGw1OHhuOWZwQXZsTmE0TdIB0AFBVV95cUxOOWxERDBFWTJOTjByQ3ZpR3QzMWpfVVFYMUdsZ1dGRVF1UERidUZXak5feXJESl9IYTg5bkUydndUREZmOHN1alJkMzRSZV9fOEJObGJJNnFKb1IyUWVzZXgwLUFCLTkwZGZuX0t3eHY0dUpjZV9zN0NKZHJuQXJ0Z1NnNGJxN2ZjWTRCQVBnTmZtM20xaVpUSEFsNXlPOXRmWjFYRFpFby1pc3JrcUVsWG5qVm5ZbFpFeTlKYWtNeE5WY3pZeUI5aVQtUXdDXzM3?oc=5",
+          "source": "Live Law"
+        },
+        {
+          "title": "CBI withdraws 20 petitions from SC on Bengal post-poll violence - Rediff.com",
+          "pubDate": "2026-10-28",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNU5JYjZGN3poN01PNm9SVkoyNFBoaVQ1UHFjNGEtZGI0ZEQtRVlKcEQ4U1VGM3g5b0NnOEp3VmRYZzlLaHo5UU9xVzFKUHJadHFxR21RVmp4MDRZRVYzSjFyYmV5T2lldklZRDRuSzJsX0VXanl2T1RkNjhUbDZTb0NCYTJFbnREZHhjbzJibkxzdFNqZ05yWEtNSWhUWWFxaUNrYXFFU1lod1p2SWFBbNIBswFBVV95cUxQUmZYakx0X1hDQl84OHpyT1Fycm9DS2ozdnBtQ1ZSTUZ4eW56bTM2Z1dDQlloVjBKOW5jUFl1QU1mQjN6LXZFaWpQNXVYeE5mWjhnNlc4MVpkT2xLcDlhLUlrY1A5bTVWN2ZXREpSYmx6cjBRV1lTa2lnNHI1Q1pnck4zakFoaHlJbHlFWEZiUkZUVkp0UVl1RllXT2FnaTZERWZFLVZ1QndJTTVYaGZOcVJ1aw?oc=5",
+          "source": "Rediff.com"
         },
         {
           "title": "Supreme Court: CBI Withdraws Pleas To Transfer 2021 Bengal Post-Poll Violence Trials Out Of State - LawChakra",
