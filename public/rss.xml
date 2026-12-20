@@ -5,7 +5,7 @@
     <link>https://voting-awareness.vercel.app</link>
     <description>Latest headlines on Bengal corruption cases, court hearings, and political accountability — updated every 6 hours.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:02:49 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:03:28 GMT</lastBuildDate>
     <atom:link href="https://voting-awareness.vercel.app/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://voting-awareness.vercel.app/favicon.svg</url>
@@ -52,6 +52,19 @@
       </content:encoded>
     </item>
     <item>
+      <title>Amid TMC’s internal feud, Ritabrata targets Kunal over Saradha scam - ThePrint</title>
+      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHlMUndGMmNxMWtXb2s0anpCaDgzOEpvSjlZWmpSelRxLXpmaWNYVWFlWkk0eVVQVHBEaWF3dzRxcmxHX1RKR1JjUlV6VlFKZWpjb2FXWk5wVFhPc2RwenExMzE0QjFLT0VsQmtvVEJ6U2tvb0cwb2ZlN3ZYZ0RHNEJLdDF6S2NyUzFFYWNza181Q0JmNUVpbk5oUTF4UC1WX3fSAacBQVVfeXFMT0JqZ1hsMHNZbGVQano5WGFEbFBIU2VSMWV4RXBhNjNLU3F4MGE2eFlxdWY0TExBZl9zRl9oQnFWZXgxOFFwOEpSNUpmSmxvV2lPZXBIUWxGQ0xjWUVmUXVpV2hVNXF5ZndndDdUTXpjLXdBc3RkSVlYZE1SdXFxWlpvRW5wRTNDZFVKbHY5STRVY0NGWDZDX0NadElsVlktYmNLMlppekk?oc=5</link>
+      <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
+      <source>ThePrint</source>
+      <category>saradha</category>
+      <content:encoded>
+        <![CDATA[
+          <p>Amid TMC’s internal feud, Ritabrata targets Kunal over Saradha scam - ThePrint</p>
+          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
+        ]]>
+      </content:encoded>
+    </item>
+    <item>
       <title>Amid TMC&apos;s internal feud, Ritabrata targets Kunal over Saradha scam - Press Trust of India</title>
       <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFNyN3Rtd0dLc2Q1ZUpHZkdoV3hkOU1KZXgwZmRHOXZZVklfX1lkNFBfNndVdWxIT1huZk5KLWRWSWtpNDExSHBlMEs0emx5YUdPU1pyeGdEdzExWmJvSTQ2WVBMUmhrTFFtNjVtWVlYcXhNcnpGaGItWHRYYmNOb05hZWNQMUdjZFI3SGZBYVpiakR4bm8tQ1p1Q0tFMDBVS0d0YTNpMWg3U29jbndQVW9GNA?oc=5</link>
       <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
@@ -60,19 +73,6 @@
       <content:encoded>
         <![CDATA[
           <p>Amid TMC&apos;s internal feud, Ritabrata targets Kunal over Saradha scam - Press Trust of India</p>
-          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
-        ]]>
-      </content:encoded>
-    </item>
-    <item>
-      <title>Adhikari clears CBI action in Bengal Cooperative Scam Cases - Indian Cooperative</title>
-      <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUs0bkgzZlVjNDhxMHlyclVHMG85X3c1NnpWV2Eta0owazZVbGs0ajljQzdac1ZZZjNTVEwyb014TW45OG9Ib2ZuZTUzU3Jhd3pOaUJ2RGd5THhTOHlDTXd4OTR4WXhUMjQ4RlNIQ2QzTnR5T2c2dmZTWHJXRHlYUDhDTm9vSkdUMm9zRmx1bWgtSzJ0cWZVcGpwUEM1WkVjeF9MSWVaMmpSZw?oc=5</link>
-      <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate>
-      <source>Indian Cooperative</source>
-      <category>saradha</category>
-      <content:encoded>
-        <![CDATA[
-          <p>Adhikari clears CBI action in Bengal Cooperative Scam Cases - Indian Cooperative</p>
           <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
         ]]>
       </content:encoded>
@@ -338,6 +338,19 @@
       </content:encoded>
     </item>
     <item>
+      <title>ED seeks ‘fugitive economic offender’ tag for ex-TMC youth leader Vinay Mishra | India News - Hindustan Times</title>
+      <link>https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMnhpT0dfMHFLOHQ0YUVtdW9lNW1aY1NGU2NGTGplSVpKY3VHdGEwclFpZUNoUWRMY2lkelMwRjJBeGZQYnhxTGlCTHlPMWFmZ3BldVFmRjdRNXZZbVF4RDJqdF9UNEtCWWZKVFZxa3pZQWk4WFl3V09Oc3VWRldxVjZoaDFGczhpRkxBWlZmNWpBN2pScUFnQ2t3cV85N0NFV0FfeE9ua0tiOXQtd3JuTnp1cWFpYmpra1FibVN6ZFQ3Ml9LSmlpcVFralk2WlRESl9sMl9B0gHbAUFVX3lxTE5wQ0xIb1M3dHhIVnloS1BDcGxqTHZFelpUUzdFeGwtRXRrbkh6M0FzdG1iZUNvT2NfaHp0bVJ3X2RpaUtHd2YxWlhvbGdyemNLUDhxQmtKcU5GZlA0TU5Qd3dSMjQzbXUyZzdUUGNTZlB2eHc0clAwUXQwQWV6djkxOXZPeUxLOW1aYkR1TWxOR3NiVDV1RmdjSDJxTzdIcWpLSEdTeXVwQ3QtYURjNUNDSDl2elM1THBVb0hodFV0Tk56TUFEZ1hKSzFjTS11b2k1SXpyVDV0bFl2OA?oc=5</link>
+      <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
+      <source>Hindustan Times</source>
+      <category>coal-mafia</category>
+      <content:encoded>
+        <![CDATA[
+          <p>ED seeks ‘fugitive economic offender’ tag for ex-TMC youth leader Vinay Mishra | India News - Hindustan Times</p>
+          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
+        ]]>
+      </content:encoded>
+    </item>
+    <item>
       <title>Tribal Landowners Deprived of Rs 35 Crores by Bengal TMC Govt: CAG Audit Shows Devaluation Helped Coal Scam-Linked Firm - TheWire.in</title>
       <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT0JrWkQ5b2xRZmN0MmhieWtKVFdQNkROVC10WVRqTmE1amh2YnJVeHFEMG1wdW9kajdxRml5UDFlU2dscDZLdkFrRW5JLVVnRXU0ZldQUGlrbkFZejRWZ19iS1lnTmRqM2RLSkNCZkhjbTBlUHJZMUNsV28yNVgxQnNVaEs4UnpuQmM0WUptSEJSY2hfamlMT1hieWNpVEZsWWRBa0FyakTSAa4BQVVfeXFMTmFxZTV2RVRpSEhFUjRNNlZpb1BlWnBzbXhpTEFQVHR4LWVLY3dnOUVFQTVpUU5yRjNGeWRIWThuN0RhOGQ3cFQtcVJTQV9IR2NDbzdaUFhjZjB1U1FyVld0VG9BdmNnYzhETkYzdXQ4YW8wdWZ3RU9ZMklqYUtjY2hTTzR0VmlnTVE2ckxsX0M1cm16QjlSZmlkMi1BTmdDNzhqNjhra1VoalhyTlpn?oc=5</link>
       <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
@@ -385,19 +398,6 @@
       <content:encoded>
         <![CDATA[
           <p>Coal scam accused Vinay Mishra hiding in Vanuatu under new identity, says CBI - Daijiworld</p>
-          <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
-        ]]>
-      </content:encoded>
-    </item>
-    <item>
-      <title>Fugitive coal scam accused is director of one Medical College - The Statesman</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOZUdWYS1YS040Wm9CTmpocXNXMk5JOVhBUFZSU3p4NHhGNlRHeU1Od1VCbTl0X1lZbUV6MlNlc05zTWw5Rmk3SWdZc29Qa0tuRTAtbnFTdlR1UVBhU2lkVkE4MHpWdWpEVTlxMkNKbEs3ZVgtQW9TWU1qVEVRUkY2MlFGUE96Y3NXTUlndkF0Q2tqd1hsRWVTUURPM3E3TGhZSy1NRmp0Tzd4VEZkUW5PUGpaa9IBuAFBVV95cUxPZG04X1pEZVBTRWRKQmNweGtKMjRhLW1paUlCWFE5T3lQMjhGREpCVUdId0xVeUJORGFSRDBBM1l2QUxzV2NrNzhCNlBhaXBMQ1NHMGRYdGhNbjdlSkFwZXlTUXhiUHNEVnNwX05HWUFlODdCVEgzbnE5TTFzQjZGemdHNzl3N01GQWg5U1dBSzQwMGFHTHhzbjFCTVNpb0JuSUo5N3hoRFNsTVFTTDVHd21OMGhuSld0?oc=5</link>
-      <pubDate>Thu, 05 Dec 2024 00:00:00 GMT</pubDate>
-      <source>The Statesman</source>
-      <category>coal-mafia</category>
-      <content:encoded>
-        <![CDATA[
-          <p>Fugitive coal scam accused is director of one Medical College - The Statesman</p>
           <p>Read more at <a href="https://voting-awareness.vercel.app/corruption">Bengal Corruption Dossier</a>.</p>
         ]]>
       </content:encoded>
