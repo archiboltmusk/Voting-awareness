@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T11:10:02.199Z",
+  "generated": "2026-12-23T18:40:32.345Z",
   "cases": {
     "saradha": {
       "articles": [
@@ -44,7 +44,44 @@
       "count7d": 0
     },
     "rose-valley": {
-      "articles": [],
+      "articles": [
+        {
+          "title": "Cal HC Grants ADC 5 Months To Dispose Of Ponzi Firm's Attached Properties, Slams It For Slow Work - ETV Bharat",
+          "pubDate": "2026-09-29",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORWZ4WU91MHNLZmpPYjFNSnlsWDdTc2JMMlZ5T25OS3VUaTlRS3JkRm1TZGcwSFNfRl9GYTluNlRtSlFVejBZOUFGS0d2WGtjRGJ3XzhQZ0RvU2dkSGIyZ294bXlzTHZnUjZFTk9GYVFyZUppS0tHYUJSckZRano4cDdjclpfWWxlSklNVTY4QzBqMGZZRnVKLV8xajZtV2JiRmFBc1ljOENIaXBzV3VMQzNhYlM2NU1FeG03NUlmYnZWWWVta0ZZeGhhcHNfNk5GOU00RW5YZkJlYUppbkk4aHBuUmVfdXZkQ0RrV1pR0gHzAUFVX3lxTE53YVZSU0dPQlpZQXNsWkEzaG00U2ZXMEhxdFoxaFYtb2ZFRnlVeGFPcTRNWjI2SkhHQzlJQjFUZGR5bk1kZWZlcTVnV09PWGl4aldoS2xlMVJXbTdKbkxIdk80dFp5SDc5aE9PM3ZwUlhiVGJpTVk0MTk1MHhfZFVkdENpdnpNTmNsdW96RFRiYm1SbXVoOEVPUDY3Q09aVXExMzVOV1p6MXRqZk9rampsSVFEMlFRSXE1b1d0VmxDa2gyTS0xMFpzdF9oeTN2VjR3bHRFVlE3bVNwYVpud09CZWU1dGpwdko2dWlZMzV0dm9IOA?oc=5",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "Govt hands over Rs 515 crore to Asset Disposal Committee for refund to victims of Rose Valley Ponzi scam - News On AIR",
+          "pubDate": "2026-05-27",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzA0RlZaOWRzdmJvMVRXZTRiZTBxTE85cHRsdjc3V3hibkJKTC0wNVBrdS1DcmJXNGdEQ3FqOXVKWi1paTRhTVdWZFpKd0Fmd3ZyUERlTTh0WTlrYllmNTRLc3VXRElGOFFRclNUTWs4NEljaHhqNng5Y3R4SnNVd3VuSUpxbVp6SE9YWk1YZUhxcFRyZC1SZXRxNEFxUHNubVB5dFdISFdIU0RITWFjU0pkTlVpSGFD?oc=5",
+          "source": "News On AIR"
+        },
+        {
+          "title": "West Bengal: ED disburses Rs 127.69 crore to 1.73 lakh Rose Valley scam victims - ANI News",
+          "pubDate": "2026-04-28",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOU9fbVpoN1RjWUdaYUFaVjNTVERaRTVqRkM2a0xhNHlCbWdyOS1pTTlyWTVaRTRnVmhTM1l1SVRFVHViUy02eW1BdG5aZXhQQ0dWZENMeU0wc0tsSE1wbGlwUXdOM1ZxdjllUERoclRyNjk4Y3doTHdsTFlvRGpHMXNrRUFDZ0hRUEVRejV1VHpJbmh3Y1JveWR6M045WFNERWFhWmRlQ2laNFpPcGRrQmZqVlo4TXlsVUswSnpDQURfUm51M0NiOWRVWDgyRHNUUUV3eXFYQ1k?oc=5",
+          "source": "ANI News"
+        },
+        {
+          "title": "Rose Valley Scam: ED Returns ₹127.69 Crore to Over 1.73 Lakh Investors - Moneylife",
+          "pubDate": "2026-04-27",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcjUwcHV5Yl9rRVBwQ1BDYmNLWnk1QTN6bnVuU1hHQkZIdV8taExkXy1PSTlnZnJqZk1UQ1hBVnJMZ2NXak83ZVJtV21XMXBROFlZRi1SMGoyNXhteHl3ODVvUm5ZTlJ5Q0dRcW9oVEtERTBlMkdYZ2xTT1FXN2R1d0wzVzdEamNGUDdZNzNqNW9hMUNHUGVwWWtkUnBJbXU3Nkg2MzNNdUZuSVFKcTZj?oc=5",
+          "source": "Moneylife"
+        },
+        {
+          "title": "₹127.69 crore has been restored to victims of Rose Valley Group scam: ED - The Hindu",
+          "pubDate": "2026-04-27",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTDFRVU5aZ25nYU9hRjFyZlRCOUttbFVhR2hydGxvLVZacF9DMXEyREdGc0dkQUNPTmFlUW5OY05zenpCbTlqYW9lU0Z4Z0x3ZGJuaUx0ZGo1TXA5UWpraElBMXVVazhsS0NXRUpXNm9pNXdTNUxiYVdwbjN3X3BmcEJUZ2c1ZDE3UmhSN2JxVW54OWJnY2IybklRYXlhMTJhNXJOVzFQUXJCUmdid29mTTBZSlgtOWI5bndCejVPRGx2Y1lHOUgw0gHOAUFVX3lxTE5rdWVVeC00dXI1RTZOb3BuNlNRNlVFcXBtNzlReG8xcFFnTFdxUkxHU2ROUnpTYVV5RVFfcmRIazFZaWYtWThOQWM4WDA3TUgwRjdCWmJ2Q2cxVFcwZ1RDbDh2LXlnM000dnc5MXBfbFF2WkFtT1dkZXhHb2NGZmFQQzBwdTVXQ29iZlpkTjZJdnQ3eW9nclJVd00zVmNGQ0tNWDl0Z2RRejFFc3YwNlpGc1ZkcHlXRUhTUkNiVEI5bzlNVHVJNlJxTlhfSV93?oc=5",
+          "source": "The Hindu"
+        },
+        {
+          "title": "Rose Valley Scam Case Explained for CAIIB BRBL 2026 - PW",
+          "pubDate": "2026-04-07",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE16QWR2b0hsZjhVMWRrNlVEUnF4OXRNUXpuX3l2UXVETGgzY0ZOZEZPb2U4WE5HWGVRcnAxb0M0QndQQk12ekhQYkgxZmN2elNkc3lTWHhOUW5tMVFqS1ZNTk9DT0VtRURfNWhxb2VQbC1xemhlanFYYQ?oc=5",
+          "source": "PW"
+        }
+      ],
       "count24h": 0,
       "count7d": 0
     },
@@ -231,12 +268,6 @@
           "source": "ETV Bharat"
         },
         {
-          "title": "TMC faces fresh turbulence as Jyotipriya Mallick, Gautam Deb quit posts - The Indian Express",
-          "pubDate": "2026-06-19",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaUJBTTM4anJLcDdhUTQyT19yLUlrNDdGWi1aZGN5amUzcDY3cHVCTjQyTUtkSy1iMno1MmVucU9ELTRBSEYzRWVCNVhpYkkyRlhCdk5HWlV5UWkya2I4NzFIWUtiTlQ3bXVGZnBRSUhrQXd6dDNIc3R6OFRJOHdRdklSalNFRHpzWmJRUkljQ3ptVE1NVXVxWmJEXzJob0d1X2I3aXZLWUxENThpUkFYcmtrdFV4WmtGRWY0Z0JB0gHEAUFVX3lxTE5QTjhEZGQyVTUzWjJZdGNwTVAyLWVBUFZPZkpWSG03dXBQMXlIMDIyVmZjQmZTV0NZT2kxRURaOHpuR1ZqSUhGcjJQNGI3ZGJjYmo2OFBic1NfWnVQeENIVzJIX3UzYWRKWUJWYjBRQzZIUlM0RW1nOG1wMEFEcUtLWVl6cFRpT0tIejYtMFpZcTdhdy1kY1FVRUoycGhvVU5wMXdRTlZOSGNOTnlnem53Uk8zbVZ2Vl8zNXlwam4zTlNTTnU?oc=5",
-          "source": "The Indian Express"
-        },
-        {
           "title": "Ex-West Bengal minister Jyoti Priya Mallick quits all TMC posts, cites health issues - The Economic Times",
           "pubDate": "2026-06-19",
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYzZNWkpEN1dINUEzcjFrcWJDOUVBNkhsZ25iOEEzR0JTQTc4WFhfQ0JQM0Rha0J4bGNpc01uOXBmSzZjeFNjX0ZUZ1lyUHJaYzlQd0FOY2hZUDVnY3NSTWNOOF80eGlTSHd4cXc2azFkUktyY1lkMXp3b0JfQXhVMl9fR19TcUFhc2REdFk1d1oyUU5mNnI5MUFsZkIwNmlMVXIyMmNpWEFjVVRvdEpzamF1VFVzeU81Z2hhQVRkRnF6YV9ZWVNWWF9oa1VpOWw1STU5OUZQRnJJSXA5aktnMUdUWGwwT0NGdjBPa0M1TWUwRF9C0gH6AUFVX3lxTE5nVi1Xc0laVGI2aUsyZTdsbHJ5VnVoMGJ2UXlzT0hZQ2RZVWtjVFJVWjFud2s0UlcydXN6cl9mdFZCMFdXOUx1cmtsNk1UazZIdnFydnB5U2E1VlFiOERLaW9UdUJTVHRxWDFWOThWSk1pOUljdVREOEJ1QUJ4TVBxOUtLbEhobU9wUTQ5MHhYQ3p1bUlwZnh0NkItTlI3aEEzZ3QzajJiQTIwcHRacktfUEtFWTlORjhMOEdBamJyUm1YOGdqcUZqOW5yNklWT3d4LWttRUJ5YWc2VVhZVlRqM3g0YmV1RUw1eUpjeWU2UzJfX3ZZN19EWHc?oc=5",
@@ -253,6 +284,12 @@
           "pubDate": "2025-01-16",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2o4OFExYTY2RUZCRXdJeU1tZXBFMlk0eUJyeDBEWDV4d0pNUkpIcFAycWhsOWJON2dkb2o4SkhuS1lvVmdzSktMYUR3QzBzQUhUc2lRVXpkZWo4YUV3TXZiN3AzTlVtZ2RJb2RmVjgwcFZ5ZmtmVUVCSzNuNFpRU2FleUJIMFRiNi1UQms3bHhGdTlaTm9sNGROYXFNWkJMSUZsV2M5N1hKY3k5cEdxNHJ2bjhvMmlLd0VSVHBISm1rMGlOV0NOVVFBUWc2TG1aWUFiNE1n0gHcAUFVX3lxTE1zamZCX25DMHV2X2o5SGprV3hVOWJxWFZjd3Q3RFBicVdnX05NeDNQaHJvLTlEMUtUemZqTmFLVEkza21vVXpLSUdpdV8xUS1Wa2tJY2NJVlBsYzRhOVQ3cW9lLW01cGJfS1ZYdHE1MmRNRlFHZnZ6eE0zUl9WRTI2N1ZFcUlsVFRTcXFaLU9qUXBrVEIzM2FLWktrS0k5NWZycDVEQ2JyNlN1UXJLZEgwUDlBNFlBc0Mwc3lxOWhkeHJEd0FIYTFqREJPVHJPNHhqcjRoS25GRUhzUjg?oc=5",
           "source": "The Hindu"
+        },
+        {
+          "title": "Former Bengal minister Jyotipriya Mallick granted bail by PMLA court in ration distribution case - Telegraph India",
+          "pubDate": "2025-01-15",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcFowRnl0UVFuRllsR21lai1YaDBxVXRBc3RjNEJ0Q2k4RHZBTGphaWRRWV9JTWJNR0ZNMVNHSzBjeW5DTUtkWmhjTC12UUt2UEg0TFI4R3JjSkJmeGxnVnlocmthTndFd1hqa2N4aDRCTTU5Y29SdVVpSUZtbjJ5VlEyZm9iWEtsejBjemc0Z0xrbHZyMXZoX1dmUEs1UF93cVNkdTRDa21XZWdBeW5FSXdnVTlhVXVVbVhYWnh6Tjc4MmNvNFk00gHMAUFVX3lxTFBHZmN0WmUzOHQ3QjJHdjRfWTY3R2tlRmRvNTZtY1BBX1pSTUhVRVBDQnN1cGJWdEFaU3Exa2xtXzBVa2RBd0JOUzZwRXdEdDlxelpnZ0dzeS1HMjYxRW9tOUpFSnZaSkhFcmJVS3htVXcyT0l3eW1CaEZaSURvOE01ZTZRWXZHLURsNkZvUTh4VUxRNklmMXN3ZWdXbFNTdzl0dFJCczFKcFVxTGVMQzJmQVBoTnhTVjV3V0M2RnNCU0RjOF9IajFfTXZ6ag?oc=5",
+          "source": "Telegraph India"
         }
       ],
       "count24h": 0,
